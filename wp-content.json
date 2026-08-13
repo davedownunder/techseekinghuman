@@ -805,6 +805,25 @@
    ],
    "featured_image_id": "9005",
    "type": "post"
+  },
+  {
+   "title": "How to be a better marketer in the AI era",
+   "slug": "how-to-be-a-better-marketer-in-the-ai-era",
+   "date": "2026-08-13 09:00:00",
+   "content": "<p><em>I sat down with Mattia Santin to talk about what marketers actually need to do differently now that AI is part of the everyday workflow. He came out of it with seven ideas and a take on each. Here they are, with mine alongside his.</em></p>\n\n<p>Mattia is a friend and a former colleague, which means the conversation skipped the warm-up. Neither of us was interested in whether AI is going to change marketing. It already has. The interesting question is narrower and more awkward: what do you personally have to do differently on Monday?</p>\n\n<p>What follows is his outtake of that conversation. Seven ideas, my view on each, and his take underneath. We agree more than we disagree, but the places where he sharpens my point are the places worth reading twice.</p>\n\n<h2>1. Hire for curiosity, not just technical depth</h2>\n\n<p>AI can bridge most technical gaps now. What it cannot do is keep asking better questions. So I hire for inquisitiveness and creativity — for people who finish a project and immediately ask <strong>what else can we do?</strong></p>\n\n<blockquote><p><strong>Mattia's take:</strong> Curiosity becomes disproportionately valuable. People who challenge assumptions and keep learning are hard to replace.</p></blockquote>\n\n<h2>2. Start with a clear business objective</h2>\n\n<p>AI makes it easy to do too many things at once. Start with the outcome and work backwards. My current test is simple: does this <strong>generate sourced demos</strong>, or just vanity metrics?</p>\n\n<blockquote><p><strong>Mattia's take:</strong> AI is not the goal. Growth is. Define the business target first, then use AI to reach it faster or in a more differentiated way.</p></blockquote>\n\n<h2>3. Experiment constantly</h2>\n\n<p>My team can now build pages, test SEO ideas, spin up demos and produce content without waiting on multiple specialist teams. That should <strong>dramatically increase testing</strong>. If your output looks the same as it did last year but arrives sooner, you have bought a discount, not an advantage.</p>\n\n<blockquote><p><strong>Mattia's take:</strong> AI should not only make the old workflow cheaper. It should increase the number of experiments, and therefore the learning a team generates.</p></blockquote>\n\n<h2>4. Speed is a competitive advantage</h2>\n\n<p>Just do it. Ship, make mistakes, learn and keep moving. AI makes quality work much faster, so <strong>learning velocity matters more than perfection</strong>.</p>\n\n<blockquote><p><strong>Mattia's take:</strong> An 80 percent solution live today teaches you more than a perfect solution weeks later. The loop that matters: ship, learn, adjust.</p></blockquote>\n\n<h2>5. Enable everyone, then share what works</h2>\n\n<p>When someone on my team discovers a useful AI workflow, we teach everyone immediately. New capabilities should <strong>spread, not sit with one specialist</strong>.</p>\n\n<blockquote><p><strong>Mattia's take:</strong> AI knowledge should not live with one designated AI person. The compounding happens when the whole team applies the same capability to different problems.</p></blockquote>\n\n<h2>6. Connect AI to the data that makes you different</h2>\n\n<p>My biggest step change came from connecting AI to product data, customer questions, CRM records and real sales conversations. <strong>Proprietary knowledge creates better marketing.</strong> A model with no access to your business can only give you the median answer, and the median answer is what your competitors are getting too.</p>\n\n<blockquote><p><strong>Mattia's take:</strong> Generic models have generic knowledge. Your own data is the advantage, but only if it is connected and trustworthy. Messy data creates messy answers faster.</p></blockquote>\n\n<h2>7. Culture is the prerequisite for everything above</h2>\n\n<p>The first six only work when people have permission to experiment, connect tools, publish quickly and learn from mistakes. <strong>Autonomy turns AI into an advantage.</strong></p>\n\n<blockquote><p><strong>Mattia's take:</strong> This is the most important point. Without access, trust and permission to ship, AI mostly makes existing processes slightly faster rather than creating exceptional marketing.</p></blockquote>\n\n<h2>Where we landed</h2>\n\n<p>AI does not automatically create better marketing. It gives good marketers more leverage. That distinction is the whole conversation, and it is the reason two teams with identical tool stacks can end up in completely different places.</p>\n\n<p>The teams that win will combine:</p>\n\n<ul>\n<li>Curious people</li>\n<li>Clear business goals</li>\n<li>Fast, constant experimentation</li>\n<li>Proprietary data, connected and trusted</li>\n<li>A culture with permission to actually ship</li>\n</ul>\n\n<p>Read that list again and notice how little of it is about AI. Five of the seven ideas are things a good marketing leader should have been doing in 2015. What has changed is the penalty for not doing them. Curiosity used to be a nice trait; now it is the only part of the job a model cannot cover for you. A vague objective used to waste a quarter; now it wastes a quarter at ten times the volume.</p>\n\n<p>The seventh idea is the one I would defend hardest, and Mattia called it too. Every organisation I have seen get real value out of this did the boring governance work first — access, trust, permission to publish. Everyone still waiting for AI to pay off is usually waiting for someone to sign something.</p>\n\n<h2>Download the carousel</h2>\n\n<p>Mattia turned the conversation into a ten page carousel — the seven ideas, both takes, and where we landed. It is a good thing to put in front of a team and argue with.</p>\n\n<p><a href=\"/downloads/better-marketing-in-the-ai-era-carousel.pdf\" download><strong>Download the carousel (PDF, 10 pages)</strong></a></p>\n\n<h2>Your homework</h2>\n\n<p>Pick the one of the seven your team is worst at, not the one you find most interesting. They are rarely the same. Then ask the more uncomfortable version of the question: if it is number seven, who exactly is withholding the permission, and have you actually asked them?</p>\n\n<p><em>With thanks to Mattia Santin for the conversation and the takes.</em></p>\n",
+   "excerpt": "I sat down with Mattia Santin to talk about what marketers actually need to do differently now AI is in the everyday workflow. Seven ideas, my view on each, and his take alongside. AI does not automatically create better marketing — it gives good marketers more leverage.",
+   "categories": [
+    "Blog"
+   ],
+   "tags": [
+    "AI",
+    "Marketing",
+    "Leadership",
+    "Growth",
+    "Culture"
+   ],
+   "featured_image_id": "9010",
+   "type": "post"
   }
  ],
  "attachments": {
@@ -1040,7 +1059,8 @@
   "1252": "/wp-content/uploads/2026/06/fable-timeline.png",
   "1253": "/wp-content/uploads/2026/06/fable-price-chart.png",
   "9002": "/wp-content/uploads/2025/03/transforming-outdated-city-systems-with-brightai-alex-hawkinson.jpg",
-  "9005": "/wp-content/uploads/2024/05/a-surgeon-at-the-heart-of-ai-dr-zain-khalpey-part-2.jpg"
+  "9005": "/wp-content/uploads/2024/05/a-surgeon-at-the-heart-of-ai-dr-zain-khalpey-part-2.jpg",
+  "9010": "/images/blog/better-marketing-in-the-ai-era.png"
  },
  "nav_items": [
   {
@@ -1086,7 +1106,7 @@
  ],
  "stats": {
   "pages": 6,
-  "posts": 49,
-  "attachments": 233
+  "posts": 50,
+  "attachments": 234
  }
 }
