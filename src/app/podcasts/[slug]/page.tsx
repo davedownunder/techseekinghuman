@@ -28,12 +28,28 @@ export async function generateMetadata({
 }
 
 function cleanWordPressHtml(html: string): string {
-  return html
-    .replace(/<!-- wp:.*?-->/g, "")
-    .replace(/<!-- \/wp:.*?-->/g, "")
-    .replace(/wp-block-[a-z-]+/g, "")
-    .replace(/class="[\s]*"/g, "")
-    .trim();
+  return (
+    html
+      .replace(/<!-- wp:.*?-->/g, "")
+      .replace(/<!-- \/wp:.*?-->/g, "")
+      // WordPress expanded bare YouTube URLs into players server-side via oEmbed.
+      // That never carried over to this rebuild, so embed blocks rendered the raw
+      // URL as plain text. Convert them into responsive iframes here.
+      .replace(
+        /https?:\/\/(?:www\.)?(?:youtu\.be\/|youtube\.com\/watch\?v=)([A-Za-z0-9_-]{6,})[^\s<"']*/g,
+        (_match, id: string) =>
+          `<span class="relative block w-full aspect-video my-8 rounded-2xl overflow-hidden">` +
+            `<iframe class="absolute inset-0 w-full h-full" ` +
+            `src="https://www.youtube-nocookie.com/embed/${id}" ` +
+            `title="YouTube video player" loading="lazy" ` +
+            `allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" ` +
+            `referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>` +
+          `</span>`
+      )
+      .replace(/wp-block-[a-z-]+/g, "")
+      .replace(/class="[\s]*"/g, "")
+      .trim()
+  );
 }
 
 export default async function PodcastPost({
