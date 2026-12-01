@@ -1,448 +1,230 @@
 # No Wheel. No Pedals. No Say. The $30,000 Cybercab.
 
-**Tech Seeking Human: Future Probability 03 (two-host episode, punchy cut)**
-**Runtime target:** about 11 minutes, roughly 1,650 spoken words. Timestamps are estimates, so re-time after the edit.
+**Tech Seeking Human: Future Probability 03 (solo episode)**
+**Runtime target:** about 10 minutes, roughly 1,500 spoken words. Timestamps are estimates, so re-time after the edit.
+**If you need it shorter, cut these first:** the "about twenty states" paragraph in section 3 (saves ~20s), the Michigan lane sentence in section 4 (~10s), and the national jobs paragraph in section 7 (~15s). The episode still holds together without them.
 **Status:** ready to record. Check the fact sheet on the day you record, because Tesla can change these terms with a month's notice.
 
-**Style note:** short lines and no speeches. If a line runs past two sentences, cut it. Leave the jokes room to breathe and nothing else.
-
-## Hosts
-
-- **DAVE:** has read the fine print. Brings the facts, keeps it fair.
-- **CO-HOST:** the parent and the sceptic, and the outrage. *(Replace "CO-HOST" with your co-host's name. It's a straight find-and-replace.)*
+**How to play it:** you've just read about this on your phone, and you're reacting out loud. Sometimes you read a line straight off the screen, in italics below, *then* react. Keep it loose. The bracketed stage directions are suggestions, not rules. If a bit isn't landing in the moment, skip it.
 
 ---
 
 ## Cold open (0:00)
 
-**CO-HOST:** No steering wheel.
+*[Phone in hand. Mid-scroll.]*
 
-**DAVE:** Nope.
+Okay. I've just read something and I need to talk about it.
 
-**CO-HOST:** No accelerator.
+Tesla's Cybercab is on sale. You can buy one. Thirty thousand dollars.
 
-**DAVE:** Nope.
+No steering wheel. No accelerator. No brakes.
 
-**CO-HOST:** No brakes.
+*[beat]*
 
-**DAVE:** It *has* brakes. You just can't touch them.
+Well, it *has* brakes. I just can't touch them.
 
-**CO-HOST:** That's worse!
-
-**DAVE:** Thirty thousand dollars. Tesla's Cybercab. On sale now.
-
-**CO-HOST:** For a car I can't drive.
-
-**DAVE:** For a car you can't drive.
+Which is somehow worse.
 
 **[STING / TITLE]**
 
 ---
 
-## 1. You can't take over (0:30)
+## 1. I can't take over (0:30)
 
-**CO-HOST:** This is the weirdest thing I've ever heard of. You buy a car, and you have zero control over it.
+So let me get this straight. I spend thirty grand on a car, and I'm not allowed to drive it. At all. It's fully robotic. I get in, I say where, it goes.
 
-**DAVE:** Fully robotic. You get in, you say where, it goes.
+And when something goes wrong? A kid runs out. A dog. A cop waving me through a red light. A flooded road.
 
-**CO-HOST:** And when something goes wrong? A kid runs out. A dog. A kangaroo.
+What do I do?
 
-**DAVE:** It's Texas, so maybe an armadillo.
+*[scrolling]*
 
-**CO-HOST:** A cop waving you through a red light. A flooded road. What do I do?
+I can wait. I can press a button and call Tesla's remote assistance. Or I can get out.
 
-**DAVE:** You wait. You press a button for Tesla's remote assistance. Or you get out.
+That's it. There's nothing to grab.
 
-**CO-HOST:** That's it?
+In every car I've ever owned, the last line of defence is *me*. In this one, it's the software, plus a support team somewhere else.
 
-**DAVE:** That's it. There's nothing to grab.
+And it's not doing 20 in a car park. It's started taking passengers on the interstate in Austin. One rider filmed it doing 55, in the rain.
 
-**CO-HOST:** In every car I've ever owned, the last line of defence is *me*.
-
-**DAVE:** In this one, the last line of defence is the software. Plus a support team somewhere else.
-
-**CO-HOST:** And it's not doing 20 in a car park. How fast does it go?
-
-**DAVE:** It's started taking passengers on interstates in Austin. One rider filmed it doing 55 miles an hour, in the rain.
-
-**CO-HOST:** Fifty-five. No human in control. With people walking across the road.
-
-**DAVE:** That's the product.
+Fifty-five miles an hour. No human in control. With people crossing the road.
 
 ---
 
 ## 2. It only knows what it's seen (1:30)
 
-**DAVE:** Can I say the thing I've always thought?
+Here's the thing I've always thought.
 
-**CO-HOST:** Go.
+We've had driverless trains since the eighties. Vancouver, Singapore, Sydney. And every single one runs on a fenced-off track. No crossings. No pedestrians. A train can't even *swerve*, and we still fence it in.
 
-**DAVE:** We've had driverless trains since the eighties. Vancouver, Singapore, Sydney.
+But a car on an open street, with kids and dogs everywhere? Sure. No wheel. Off you go.
 
-**CO-HOST:** So what's the problem?
+That's completely backwards.
 
-**DAVE:** Every one of them runs on a fenced-off track. No crossings, no pedestrians, no kangaroos. A train can't even *swerve*, and we still fence it in.
+And these cars only know what they've been trained on. True story: in 2017, Volvo tested its self-driving cars in Canberra, and they couldn't work out where the kangaroos were. The system judged distance using the ground. A kangaroo in mid-hop looks further away. Then it lands, and suddenly it's right there.
 
-**CO-HOST:** And most trains still have a driver.
+Because the system was built in Sweden. For moose.
 
-**DAVE:** Right. But a car on an open street, with kids and dogs everywhere? Sure, no wheel, off you go.
+Eighteen months studying kangaroos, and they still didn't have a reliable fix.
 
-**CO-HOST:** Backwards.
+Every city has its own kangaroo. Mine's Boston.
 
-**DAVE:** Completely backwards. And speaking of kangaroos, this actually happened. In 2017, Volvo tested its self-driving cars in Canberra.
+*[leaning in]*
 
-**CO-HOST:** And?
+I drive in Boston. They call us Massholes for a reason. Nobody indicates. The lanes are a suggestion. The rotaries were designed by people who hate you. And I-95 at rush hour? No AI on earth has been trained on that.
 
-**DAVE:** It couldn't work out where the kangaroos were. The system judged distance using the ground. A roo in mid-hop looks further away, then it lands and suddenly it's closer.
+So is the Cybercab coming to Boston? Not a chance. Massachusetts doesn't even have a law that allows driverless cars. Not one robotaxi carries a paying rider in this whole state. And Boston's Chief of Streets told City Council that *Waymo*, not even Tesla, hadn't shown it could handle Boston.
 
-**CO-HOST:** Because it was built for...
+The locals will make sure no person, no car and no AI ever figures out I-95.
 
-**DAVE:** Moose. It was built in Sweden, for moose. After 18 months studying kangaroos, Volvo still didn't have a reliable fix.
-
-**CO-HOST:** So it only knows what it's been trained on.
-
-**DAVE:** That's the whole point. These cars are only as good as what they've seen before. Every city has its own kangaroo.
-
-**CO-HOST:** And yours is?
-
-**DAVE:** I drive in Boston.
-
-**CO-HOST:** Oh no.
-
-**DAVE:** They call us Massholes for a reason. Nobody indicates. The lanes are a suggestion. And rotaries.
-
-**CO-HOST:** Rotaries?
-
-**DAVE:** Roundabouts. Designed by people who hate you. And I-95 at rush hour? No AI on earth has been trained on that.
-
-**CO-HOST:** So when's the Cybercab coming to Boston?
-
-**DAVE:** Not any time soon. Massachusetts doesn't even have a law allowing driverless cars. Not one robotaxi carries a paying rider in the whole state. And Boston's Chief of Streets told City Council that Waymo hadn't shown it could handle Boston.
-
-**CO-HOST:** Waymo. Not even Tesla.
-
-**DAVE:** The locals will make sure no car, no person and no AI ever figures out I-95.
-
-**CO-HOST:** Boston: the last line of defence.
+Boston: the last line of defence.
 
 ---
 
 ## 3. Who let this happen? (3:00)
 
-**CO-HOST:** Here's what I can't get past. It's only Texas and Florida.
+So where *can* you use it? Texas and Florida. That's it. Austin, Dallas, Houston, Fort Worth, San Antonio. Miami, Orlando, Tampa.
 
-**DAVE:** Eight cities. Austin, Dallas, Houston, Fort Worth, San Antonio. Miami, Orlando, Tampa.
+Is that a coincidence?
 
-**CO-HOST:** Is that a coincidence?
+*[scrolling]*
 
-**DAVE:** No. Those are two of the most permissive states in the country for driverless cars.
+No. Texas passed a law in 2017 that lets cars drive with *nobody* in the driver's seat, and it banned cities from making their own rules. So Austin can't say no. This year they added a permit, but only for commercial fleets. If you *own* one, you don't need a permit at all.
 
-**CO-HOST:** How permissive?
+Florida? Same idea, no state permit.
 
-**DAVE:** Texas passed a law back in 2017 that allowed driverless cars with no safety driver, and it banned cities from writing their own rules. So Austin can't say no.
+And where's Tesla's headquarters? Austin. Where's the Cybercab built? Austin.
 
-**CO-HOST:** The city where it's driving can't say no?
+Not a coincidence.
 
-**DAVE:** Can't. This year Texas added a permit for commercial fleets. But personal-use vehicles are exempt.
+To be fair, it's not *only* Texas and Florida that allow driverless cars. Around twenty states have said yes in some form. But California makes you get permits first, which is why Tesla still has a safety driver there. Massachusetts and New York both want a human in the car. Most of the rest haven't passed anything at all.
 
-**CO-HOST:** So if I *own* one...
+So Tesla picked the two states with the fewest hoops.
 
-**DAVE:** No state permit needed.
+And federally? Nobody signs off in advance. In the US, carmakers *self-certify*. Tesla says it meets the safety standards, and the regulator checks afterwards. They're checking now. There's a federal audit open, because the federal brake rule literally says brakes are "activated by means of a foot control".
 
-**CO-HOST:** And Florida?
+*[beat]*
 
-**DAVE:** Florida's law lets a fully autonomous car drive with no human in it, and there's no state permit at all.
+There's no foot.
 
-**CO-HOST:** And Tesla just happens to be headquartered in...
+Here's what really gets me, though. About ten states let you plug a solar panel into your balcony. Texas isn't one of them. Florida isn't one of them.
 
-**DAVE:** Austin. And the Cybercab's built in Austin.
+So in Texas, a robot car with no brake pedal can do 55 on the interstate, no permit. But a solar panel on my balcony is a step too far.
 
-**CO-HOST:** Not a coincidence.
-
-**DAVE:** Not a coincidence.
-
-**CO-HOST:** So how many states allow a car with *nobody* in the driver's seat?
-
-**DAVE:** Around twenty have laws that say yes. Arizona, California, Georgia, Nevada, Tennessee, plus Texas and Florida.
-
-**CO-HOST:** Twenty?!
-
-**DAVE:** About twenty. But they're not all equal. California makes you get permits first. That's why Tesla's still got a safety driver there.
-
-**CO-HOST:** And the ones that say no?
-
-**DAVE:** Massachusetts and New York both want a human in the car. Most of the rest haven't passed anything at all.
-
-**CO-HOST:** So it's a grey area in half the country.
-
-**DAVE:** And Tesla picked the two states with the fewest hoops for a car you *own*.
-
-**[ON SCREEN: US map in four colours. Green: says yes. Amber: yes, with permits. Red: requires a human. Grey: no law yet.]**
-
-**CO-HOST:** What about the federal government? Someone signed off on a car with no brake pedal.
-
-**DAVE:** That's the thing. Nobody signs off in advance. In the US, carmakers *self-certify*. Tesla says it meets the safety standards, and the regulator checks afterwards.
-
-**CO-HOST:** And did they check?
-
-**DAVE:** They're checking now. NHTSA opened an audit in September, the day public rides started. The federal brake rule says brakes are "activated by means of a foot control".
-
-**CO-HOST:** There's no foot!
-
-**DAVE:** There's no foot. No finding against Tesla yet, and the cars are still running.
-
-**CO-HOST:** Okay, here's what makes me crazy. I can't plug a solar panel into my balcony.
-
-**DAVE:** In most of America, you can't. About ten states have passed laws allowing plug-in balcony solar.
-
-**CO-HOST:** Is Texas one of them?
-
-**DAVE:** No.
-
-**CO-HOST:** Florida?
-
-**DAVE:** No.
-
-**CO-HOST:** So in Texas, a robot car with no brake pedal can do 55 on the interstate, no permit. But a solar panel on my balcony is a step too far.
-
-**DAVE:** Put like that...
-
-**CO-HOST:** It's the Wild West.
-
-### Robots plus humans: why the mix doesn't work (4:45)
-
-**DAVE:** I'll give their side, to be fair. Humans kill about 40,000 people a year on American roads. The bet is that software ends up safer than us.
-
-**CO-HOST:** And if *every* car was a robot, I'd probably buy that.
-
-**DAVE:** But?
-
-**CO-HOST:** But it's not every car. It's robots *mixed in* with humans. Massholes, teenagers, someone eating a burrito on I-95.
-
-**DAVE:** It's like someone else taking over my Claude halfway through a job. They don't know how I use it, and it all goes sideways.
-
-**CO-HOST:** Two completely different ways of driving, sharing one road.
-
-**DAVE:** And the data actually backs you up. Look at Waymo's most serious crashes. Of the worst 23, 16 were a *human* rear-ending the Waymo.
-
-**CO-HOST:** So the robot's not the bad driver.
-
-**DAVE:** An independent insurance-industry study this year found Waymo crashes about two-thirds less than human drivers. The robot's fine. It's the *mix* that's the problem.
-
-**CO-HOST:** So where does this end up?
-
-**DAVE:** My bet? Separate roads. Lanes for the robots, lanes for the humans.
-
-**CO-HOST:** Is anyone actually doing that?
-
-**DAVE:** Michigan. There's a test lane on I-94 near Detroit, set up for automated vehicles, and a plan to stretch it 40 miles to Ann Arbor.
-
-**CO-HOST:** How's that going?
-
-**DAVE:** The county it runs through voted against it.
-
-**CO-HOST:** Of course they did. Hang on. A dedicated lane, for driverless vehicles only, fenced off from people...
-
-**DAVE:** Yeah.
-
-**CO-HOST:** That's a *train*.
-
-**DAVE:** *(laughs)* We've reinvented the train.
-
-**CO-HOST:** And until then, they're testing on public streets.
-
-**DAVE:** With pedestrians who never signed anything.
+It's the Wild West.
 
 ---
 
-## 4. The $299 kill switch (6:00)
+## 4. Robots plus humans don't mix (4:30)
 
-**CO-HOST:** Okay. Thirty grand. Then what?
+Now, Tesla's answer is this: humans kill about 40,000 people a year on American roads. Software will be safer.
 
-**DAVE:** Then $299 a month. Mandatory. The contract says, quote, *"Your Cybercab will not operate without an active Autonomy Subscription."*
+And honestly? If *every* car was a robot, I'd probably buy that.
 
-**CO-HOST:** So if I stop paying...
+But it's not every car. It's robots *mixed in* with humans. Massholes. Teenagers. Someone eating a burrito on I-95.
 
-**DAVE:** It's a thirty-thousand-dollar couch.
+It's like someone else taking over my Claude halfway through a job. They don't know how I use it, and it all goes sideways.
 
-**CO-HOST:** Can they change the price?
+And the data actually backs this up. Look at Waymo's most serious crashes: of the worst 23, sixteen were a *human* driving into the back of the Waymo. An independent safety study this year found Waymo crashes about two-thirds less than people do.
 
-**DAVE:** With a month's notice. They can suspend you for a week after three strikes for "unsafe use". Or they can cut you off.
+So the robot's not the bad driver. The *mix* is the problem.
 
-**CO-HOST:** Five-year cost?
+Which means I think we end up with separate roads. Lanes for robots, lanes for humans. Michigan's already testing a lane like that on I-94 near Detroit. The county it runs through voted against it, of course.
 
-**DAVE:** About forty-seven and a half thousand dollars. Before insurance, tax or charging.
+But hang on. A dedicated lane, for driverless vehicles only, fenced off from people...
 
-**CO-HOST:** Not a thirty-grand car.
+*[beat]*
 
-**DAVE:** Elon told MKBHD the fee's too high. But nothing's changed yet.
-
-**CO-HOST:** A tweet isn't a price.
-
-**[ON SCREEN: $29,990 + ~$17,640 = ~$47,630 over five years]**
+That's a train. We've reinvented the train.
 
 ---
 
-## 5. The Carrie Bradshaw car (7:00)
+## 5. The $299 kill switch (5:45)
 
-**CO-HOST:** Where does it actually work?
+Okay, back to the fine print. Thirty grand gets you the car. Then there's this.
 
-**DAVE:** Only inside Tesla's lines. In Tampa, that's about 14% of the city. In Orlando, 22%.
+*[reading]* "Your Cybercab will not operate without an active Autonomy Subscription."
 
-**CO-HOST:** Tiny.
+Two hundred and ninety-nine dollars a month. Mandatory. Stop paying, and you own a thirty-thousand-dollar couch.
 
-**DAVE:** Austin's the exception, where it's actually bigger than the city. But at the metro level, every zone is around a tenth of the area or less.
+They can change the price with a month's notice. Three strikes for "unsafe use" and it's parked for a week. Over five years, you're at about forty-seven and a half thousand dollars, before insurance or charging.
 
-**CO-HOST:** And outside the line?
-
-**DAVE:** It parks.
-
-**CO-HOST:** So it's two seats. Downtown. Well paid. Apartment, office, brunch, bar.
-
-**DAVE:** Yep.
-
-**CO-HOST:** It's the Carrie Bradshaw car.
-
-**DAVE:** Except Carrie lived in Manhattan, and New York's not on the list.
-
-**CO-HOST:** Carrie Bradshaw, if she lived in Tampa.
-
-**DAVE:** And gave up a pair of Manolos a month.
-
-**[ON SCREEN: zone table, below]**
+Elon told MKBHD the fee's too high. But nothing's changed yet. A tweet isn't a price.
 
 ---
 
-## 6. The family test (7:45)
+## 6. Why would anyone own one? (6:30)
 
-**CO-HOST:** I've got a 13-year-old. Can I send her to soccer in it?
+And this is where I think the whole thing falls apart. Why would *one* person own this?
 
-**DAVE:** Under 13: not allowed in it at all.
+It's two seats. Kids under 13 aren't allowed in it at all, and teenagers need an adult with them. So it's not a family car. It's the Carrie Bradshaw car, if Carrie lived in Tampa.
 
-**CO-HOST:** Fine, she's 13.
+If it drives itself, why wouldn't you go halves with three or four friends? It drops you at work, then goes and gets your mate.
 
-**DAVE:** Thirteen to seventeen: only with an adult.
+And if you're sharing it anyway... why own it at all? Why not just call one when you need it?
 
-**CO-HOST:** So I still go.
+Think about New York. Nobody in New York is buying one of these. Where are you going to *put* it? A monthly garage spot in Manhattan is around five hundred dollars. Add the $299, and you're paying eight hundred a month before you've even paid for the car.
 
-**DAVE:** You still go. And it's two seats, so the other kid stays home.
+Or you could just open an app.
 
-**CO-HOST:** Can I drive it from my phone? Like a drone?
-
-**DAVE:** No. Nobody drives it. Not even you.
-
-**CO-HOST:** So the car does the driving...
-
-**DAVE:** ...and you still do the chaperoning.
+I don't think the ownership model works. I think the robotaxi works, and the *purchase* is the gimmick.
 
 ---
 
-## 7. Who's it for? (8:30)
+## 7. And what about the drivers? (7:15)
 
-**CO-HOST:** And young people? They can barely afford groceries.
+But here's the part nobody's talking about. If the robotaxi wins, what happens to the people who drive for a living now?
 
-**DAVE:** Thirty grand plus $299 a month forever. That's the biggest bill after rent.
+New York City alone has somewhere between a hundred thousand and a hundred and eighty thousand licensed taxi and rideshare drivers, depending on whose count you use. For a lot of them, this is extra money on the side. For a lot of them, it's the whole income.
 
-**CO-HOST:** They'll pay per ride, or they'll get the bus.
+Do some napkin maths with me. Say in ten years most of those trips are driverless. That's well over a hundred thousand people in *one* city who need a new job. Add their families, and you're into hundreds of thousands of people.
 
-**DAVE:** Can it at least earn money as a robotaxi while you sleep?
+Then go national. Uber drivers, taxi drivers, delivery drivers, truck drivers. Estimates of jobs at risk range from a few hundred thousand to over three million, depending on who's counting.
 
-**CO-HOST:** Can it?
+And the city changes too. If cars don't need to park, what happens to all the parking garages? The street parking? The guy at the airport rank? Robotaxis are cheaper because there's nobody to pay. The saving comes from somewhere, and it comes from a paycheque.
 
-**DAVE:** Not allowed. Not until at least mid-2027, reportedly.
-
-**CO-HOST:** So who does that leave?
-
-**DAVE:** Rich, single or a couple, no kids, living and working inside one of eight zones.
-
-**CO-HOST:** That's not a car. That's a pilot programme with a price tag.
+I'm not saying stop the technology. I'm saying nobody's planning for the people.
 
 ---
 
-## 8. Probability Board (9:15)
+## 8. Is this the future? (8:15)
 
-**DAVE:** Quick-fire. These are our own calls, not a published forecast.
+So, is this the future of driving?
 
-**[ON SCREEN: board reveals each row]**
+*[beat]*
 
-**DAVE:** Personal Cybercab outside Texas and Florida by end of 2027?
+It's the future of *not* driving. That's kind of the point, and kind of the problem.
 
-**CO-HOST:** Thirty-five percent.
+My odds, and these are my own calls:
+- Personal Cybercab outside Texas and Florida by end of 2027: **35%**.
+- Driverless paying rides in Boston by 2028: **10%**, and that's being generous to I-95.
+- Car-as-a-subscription normal by 2030: **65%**. That's coming either way.
 
-**DAVE:** In California by end of 2027?
+My verdict? It's probably the future of *getting around*. But it's not the future of *owning* a car. Not when you can't touch the brakes, you can't leave the zone, and you can't stop paying.
 
-**CO-HOST:** Twenty.
+Ride one. Don't buy one.
 
-**DAVE:** Tesla cuts the $299?
-
-**CO-HOST:** Fifty-five. Elon already called it too high.
-
-**DAVE:** Teens allowed to ride alone by end of 2027?
-
-**CO-HOST:** Fifteen. That's the one parents want, and the lawyers won't allow.
-
-**DAVE:** A *federal* rule for cars with no wheel and no pedals by 2028?
-
-**CO-HOST:** Forty. Someone has to close this gap.
-
-**DAVE:** No-wheel cars the majority of US sales by 2035?
-
-**CO-HOST:** Under ten.
-
-**DAVE:** Paying riders in a driverless car in Boston by end of 2028?
-
-**CO-HOST:** Ten. And that's being generous to I-95.
-
-**DAVE:** A US city with a robots-only lane on a major road by 2030?
-
-**CO-HOST:** Twenty-five. Michigan's trying, and the locals already said no.
-
-**DAVE:** Car-as-a-subscription normal by 2030?
-
-**CO-HOST:** Sixty-five. That's coming either way.
+And maybe ask your state rep why the robot car got approved before the solar panel did.
 
 ---
 
-## Verdict and homework (10:45)
+## Close (9:00)
 
-**DAVE:** So, is this the future of driving?
+So tell me. Would you get in a car with no wheel, doing 55, with no way to stop it? And if you drive for a living, what's your plan for ten years from now?
 
-**CO-HOST:** It's the future of *not* driving. That's the problem.
+Let me know in the comments.
 
-**DAVE:** It might be the future of getting around.
-
-**CO-HOST:** But it's not the future of owning a car. Not when you can't touch the brakes, you can't leave the zone, and you can't stop paying.
-
-**DAVE:** Ride one, don't buy one.
-
-**CO-HOST:** And maybe ask your state rep why the robot car got approved before the solar panel did.
-
-**DAVE:** Homework: would you get in a car with no wheel, doing 55, with no way to stop it?
-
-**CO-HOST:** Tell us in the comments. Yes or no.
-
-**DAVE:** I'm Dave Anderson.
-
-**CO-HOST:** I'm [CO-HOST].
-
-**BOTH:** This is Tech Seeking Human.
+I'm Dave Anderson. This is Tech Seeking Human.
 
 ---
 
-## On-screen: how much of each city works
+## On-screen graphics
 
-| City | Tesla zone (advertised) | Share of city | Share of metro or county |
-|---|---|---|---|
-| Austin | ~443 sq mi | **more than the whole city** | ~10% |
-| San Antonio | ~274 | ~54% | ~4% |
-| Houston | ~254 | ~38% | ~3% |
-| Dallas | ~150 | ~39% | ~3% (with Fort Worth) |
-| Fort Worth | ~144 | ~40% | |
-| Miami | ~59 | ~100% | ~2–3% |
-| Orlando | ~26 | ~22% | ~3% |
-| Tampa | ~24 | ~14% | ~2% |
-
-City and metro areas are approximate Census total-area figures **from memory, not looked up**. Check them before using this graphic. Total area includes water, which flatters the coastal cities. Zone sizes are Tesla's advertised figures, as reported. An independent tracker found door-to-door pickups cover about 69% of the advertised area across six cities.
+1. **0:30**, the empty dash: no wheel, no pedals.
+2. **3:00**, map of Texas and Florida with the 8 cities lit. Optional: a four-colour US map of state laws. Verify against NCSL first.
+3. **5:45**, $29,990 + ~$17,640 = ~$47,630 over five years.
+4. **6:30**, Manhattan: ~$500 parking + $299 subscription = ~$800/month, *before the car*.
+5. **7:15**, NYC: 100,000–180,000 licensed drivers. US: 0.3M–3M+ driving jobs "at risk", depending on who's counting.
 
 ---
 
@@ -450,7 +232,7 @@ City and metro areas are approximate Census total-area figures **from memory, no
 
 | Claim on air | What's reported | Confidence |
 |---|---|---|
-| No wheel, no pedals | No steering wheel, accelerator or brake pedal. **It does have brakes**: they're controlled by software, so don't say "no brakes" as fact. That's why the cold open has Dave correct the co-host. | High |
+| No wheel, no pedals | No steering wheel, accelerator or brake pedal. **It does have brakes**: they're controlled by software, so the cold open says "no brakes", then corrects itself. | High |
 | $29,990 / $299 a month | The subscription is mandatory, and the first month is included. A $1,000 non-refundable deposit. Invite only, one per person. | High |
 | Stops if you stop paying | *"Your Cybercab will not operate without an active Autonomy Subscription."* Tesla can reprice with a month's notice. Three strikes means a one-week suspension. Tesla can terminate. | High |
 | 5-year cost ~$47,600 | $29,990 + 59 × $299 = $47,631 | High (arithmetic) |
@@ -467,7 +249,11 @@ City and metro areas are approximate Census total-area figures **from memory, no
 | Mixed-traffic crashes | Ars Technica's analysis of Waymo data: of the 23 most serious Waymo crashes, 16 involved a human rear-ending the Waymo, and 3 more were a human running a red light. **This is Waymo data, not Tesla.** | Medium-high |
 | "Two-thirds less" | IIHS study (July 2026): Waymo driverless vehicles had police-reported crash involvement rates 68% lower than human drivers in the same areas. It applies only to the vehicles studied. Waymo's own figures are higher (82% fewer injury crashes), but they're self-reported. | High |
 | Michigan AV lane | Cavnue/MDOT pilot: a 3-mile left lane on westbound I-94 in Wayne County with connected and automated vehicle infrastructure, running since 2024 (planned end Dec 2025, current status unconfirmed). The proposed corridor is about 39 miles, Detroit to Ann Arbor, repurposing existing lanes. Wayne County's board voted unanimously to oppose it. It's a *connected and automated vehicle* lane, not strictly "robots only", so on air "set up for automated vehicles" is accurate. | Medium |
-| "My Claude" line | Your line. The analogy is yours, not a quote. | n/a |
+| NYC drivers | The City Reporter (Apr 2026, citing TLC data): **178,000+ TLC-licensed drivers** across yellow, green, livery and app services. Another guide says "over 100,000". One analysis says Uber/Lyft drivers outnumber yellow-cab drivers about 7 to 1. **No source found for the share who rely on it as their main income.** On air it says "for a lot of them", which is opinion, not a stat. Check the TLC Factbook for a citable figure. | Medium |
+| 10-year job loss | **Napkin maths, not a forecast.** On air it's framed as "say most of those trips are driverless". | n/a |
+| National driving jobs | Ranges from ~294,000 (UC Berkeley Labor Center: long-haul truck jobs most at risk) to ~3 million (the broad "driver/sales workers and truck drivers" category, per BLS Monthly Labor Review). It depends on the definition, so the script says "depending on who's counting". | Medium-high on the range |
+| Manhattan parking | Monthly garage parking averages about **$503** (one tracker, Oct 2026). Typical range $300–$650, and Midtown is higher ($700+). Aggregator data. | Medium |
+| Sharing with friends | **Hypothetical.** Tesla's terms are personal, non-commercial use, one car per invited customer. Co-ownership isn't addressed in what I found. Sending it empty to collect a friend is unconfirmed. Present it as "why wouldn't you...", which is how the script does it. | n/a |
 | Kids | Tesla FAQ: under-13s not permitted. 13–17s must have an adult. Two riders maximum. | High |
 | Zones | Texas: Austin, Dallas, Houston, Fort Worth, San Antonio. Florida: Miami, Orlando, Tampa. Tesla can redraw zones and hold the car for weather. | Medium-high |
 | California | Bay Area service still runs with a safety driver. No driverless permit found. | Medium-high |
@@ -475,29 +261,26 @@ City and metro areas are approximate Census total-area figures **from memory, no
 | Driverless trains | Fully driverless (GoA4) metros run in Vancouver (SkyTrain, since 1985), Singapore, Sydney Metro, Copenhagen, Dubai and others, all on segregated, fenced track. "Most trains still have a driver" is true worldwide. US mainline trains carry crews. | High (metros). Medium for "most". |
 | Volvo kangaroos | 2017, Volvo XC90 prototypes in Canberra. Its Large Animal Detection was built for moose. It used the ground as a distance reference, so a hopping roo looks further away mid-air, then closer on landing. After 18 months studying roos at Tidbinbilla, there was no reliable fix (Volvo's David Pickett to ABC). Volvo didn't "recall" anything. It was test prototypes. | High |
 | Boston | Massachusetts has no law allowing driverless operation. Testing needs a human safety driver and MassDOT approval. As of Oct 2026, no robotaxi carries paying riders in the state. Boston City Council held AV ordinance hearings (July and Oct 2026). The city's Chief of Streets said Waymo hadn't shown it could handle Boston's complexity. Waymo has mapped Boston with human drivers and lists it as "coming soon". AV bills are stuck in committee. | Medium-high |
-| Federal rule by 2028 (board) | **Our own prediction.** Nothing in the reporting says a federal rule is coming. | n/a |
 
 ---
 
 ## Chapters (for YouTube / show notes)
 
-- 0:00 No wheel. No pedals. No say.
-- 0:30 You can't take over
-- 1:30 It only knows what it's seen (trains, kangaroos and Massholes)
-- 3:00 Who let this happen? (Texas, Florida, and the solar panel)
-- 4:45 Robots plus humans: why the mix doesn't work
-- 6:00 The $299 kill switch
-- 7:00 The Carrie Bradshaw car
-- 7:45 The family test
-- 8:30 Who's it actually for?
-- 9:15 Probability Board
-- 10:45 Verdict
+- 0:00 I just read this and I have thoughts
+- 0:30 I can't take over
+- 1:30 Trains, kangaroos and Massholes
+- 3:00 Who let this happen? (Texas, Florida and the solar panel)
+- 4:30 Robots plus humans don't mix (we've reinvented the train)
+- 5:45 The $299 kill switch
+- 6:30 Why would anyone own one?
+- 7:15 What about the drivers?
+- 8:15 Is this the future?
 
 ## Show notes / site excerpt
 
-> No steering wheel. No pedals. No way to take over. Tesla's Cybercab is on sale for $29,990, plus a $299 monthly subscription it won't move without. It's legal in just two states, and that's no coincidence. We ask who let this happen, why a robot car got the green light before balcony solar did, and who on earth it's actually for.
+> No steering wheel. No pedals. No way to take over. Tesla's Cybercab is on sale for $29,990, plus a $299 monthly subscription it won't move without, and it's only legal in two states. I read the fine print and I have thoughts: kangaroos, Massholes, why we've accidentally reinvented the train, why nobody in New York will ever buy one, and what happens to the hundreds of thousands of people who drive for a living.
 
-**Tags:** FUTURE PROBABILITY 03, Tesla, Cybercab, Autonomous Vehicles, Robotaxi, Regulation, Subscriptions
+**Tags:** FUTURE PROBABILITY 03, Tesla, Cybercab, Autonomous Vehicles, Robotaxi, Regulation, Future of Work, Subscriptions
 
 ## Thumbnail idea
 
@@ -535,6 +318,11 @@ An empty driver's side with a big gap where the wheel should be, and three words
 - Understanding AI: [Human drivers keep crashing into Waymos](https://www.understandingai.org/p/human-drivers-keep-crashing-into-454)
 - MDOT: [I-94 CAV corridor project](https://www.michigan.gov/mdot/projects-studies/i-94-cav-corridor-project)
 - Transport Topics: [Michigan county board opposes I-94 self-driving corridor](https://www.ttnews.com/articles/board-opposes-smart-road-mich)
+- The City Reporter: [Women take the wheel in NYC's for-hire vehicles (TLC driver count)](https://www.thecityreporter.nyc/2026/04/21/women-leaders-drivers-taxi-tlc-uber-lyft/)
+- AutoMarketplace: [NYC taxi vs Uber/Lyft trips, Jul–Aug 2026](https://automarketplace.substack.com/p/taxi-trips-down-66-uber-and-lyft)
+- MobilityPlaces: [Monthly parking in Manhattan](https://mobilityplaces.com/insights/monthly-parking/city/manhattan-ny)
+- UC Berkeley Labor Center: [Driverless? Autonomous trucks and the future of the American trucker](https://laborcenter.berkeley.edu/driverless/)
+- BLS Monthly Labor Review: [Occupations considered at risk from automation](https://www.bls.gov/opub/mlr/2022/article/growth-trends-for-selected-occupations-considered-at-risk-from-automation.htm)
 - Drive Tesla Canada: [Cybercab begins interstate rides in Austin](https://driveteslacanada.ca/?p=126876)
 - Electrek: [Cybercab crashes and the speed problem](https://electrek.co/2026/11/16/tesla-cybercab-crashes-speed-problem/)
 - Spectrum News: [New Texas AV law takes effect end of May](https://spectrumlocalnews.com/tx/austin/news/2026/05/12/changes-coming-to-avs)
@@ -545,4 +333,4 @@ An empty driver's side with a big gap where the wheel should be, and three words
 - Solcountry: [Balcony solar laws by state](https://solcountry.com/tracker)
 - IEEE Spectrum: [Plug-in balcony solar moves from hack to household](https://spectrum.ieee.org/plug-in-solar-power)
 
-*Probability estimates are our own aggregate judgement, not a published forecast.*
+*Probability estimates are my own judgement, not a published forecast.*
