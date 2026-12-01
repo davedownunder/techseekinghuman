@@ -1,7 +1,7 @@
 # No Wheel. No Pedals. No Say. The $30,000 Cybercab.
 
 **Tech Seeking Human: Future Probability 03 (two-host episode, punchy cut)**
-**Runtime target:** about 8–9 minutes, roughly 1,150 spoken words. Timestamps are estimates, so re-time after the edit.
+**Runtime target:** about 10 minutes, roughly 1,450 spoken words. Timestamps are estimates, so re-time after the edit.
 **Status:** ready to record. Check the fact sheet on the day you record, because Tesla can change these terms with a month's notice.
 
 **Style note:** short lines and no speeches. If a line runs past two sentences, cut it. Leave the jokes room to breathe and nothing else.
@@ -71,7 +71,63 @@
 
 ---
 
-## 2. Who let this happen? (1:45)
+## 2. It only knows what it's seen (1:30)
+
+**DAVE:** Can I say the thing I've always thought?
+
+**CO-HOST:** Go.
+
+**DAVE:** We've had driverless trains since the eighties. Vancouver, Singapore, Sydney.
+
+**CO-HOST:** So what's the problem?
+
+**DAVE:** Every one of them runs on a fenced-off track. No crossings, no pedestrians, no kangaroos. A train can't even *swerve*, and we still fence it in.
+
+**CO-HOST:** And most trains still have a driver.
+
+**DAVE:** Right. But a car on an open street, with kids and dogs everywhere? Sure, no wheel, off you go.
+
+**CO-HOST:** Backwards.
+
+**DAVE:** Completely backwards. And speaking of kangaroos, this actually happened. In 2017, Volvo tested its self-driving cars in Canberra.
+
+**CO-HOST:** And?
+
+**DAVE:** It couldn't work out where the kangaroos were. The system judged distance using the ground. A roo in mid-hop looks further away, then it lands and suddenly it's closer.
+
+**CO-HOST:** Because it was built for...
+
+**DAVE:** Moose. It was built in Sweden, for moose. After 18 months studying kangaroos, Volvo still didn't have a reliable fix.
+
+**CO-HOST:** So it only knows what it's been trained on.
+
+**DAVE:** That's the whole point. These cars are only as good as what they've seen before. Every city has its own kangaroo.
+
+**CO-HOST:** And yours is?
+
+**DAVE:** I drive in Boston.
+
+**CO-HOST:** Oh no.
+
+**DAVE:** They call us Massholes for a reason. Nobody indicates. The lanes are a suggestion. And rotaries.
+
+**CO-HOST:** Rotaries?
+
+**DAVE:** Roundabouts. Designed by people who hate you. And I-95 at rush hour? No AI on earth has been trained on that.
+
+**CO-HOST:** So when's the Cybercab coming to Boston?
+
+**DAVE:** Not any time soon. Massachusetts doesn't even have a law allowing driverless cars. Not one robotaxi carries a paying rider in the whole state. And Boston's Chief of Streets told City Council that Waymo hadn't shown it could handle Boston.
+
+**CO-HOST:** Waymo. Not even Tesla.
+
+**DAVE:** The locals will make sure no car, no person and no AI ever figures out I-95.
+
+**CO-HOST:** Boston: the last line of defence.
+
+---
+
+## 3. Who let this happen? (3:00)
 
 **CO-HOST:** Here's what I can't get past. It's only Texas and Florida.
 
@@ -143,7 +199,7 @@
 
 ---
 
-## 3. The $299 kill switch (3:45)
+## 4. The $299 kill switch (5:00)
 
 **CO-HOST:** Okay. Thirty grand. Then what?
 
@@ -171,7 +227,7 @@
 
 ---
 
-## 4. The Carrie Bradshaw car (4:45)
+## 5. The Carrie Bradshaw car (6:00)
 
 **CO-HOST:** Where does it actually work?
 
@@ -201,7 +257,7 @@
 
 ---
 
-## 5. The family test (5:30)
+## 6. The family test (6:45)
 
 **CO-HOST:** I've got a 13-year-old. Can I send her to soccer in it?
 
@@ -225,7 +281,7 @@
 
 ---
 
-## 6. Who's it for? (6:15)
+## 7. Who's it for? (7:30)
 
 **CO-HOST:** And young people? They can barely afford groceries.
 
@@ -247,7 +303,7 @@
 
 ---
 
-## 7. Probability Board (7:00)
+## 8. Probability Board (8:15)
 
 **DAVE:** Quick-fire. These are our own calls, not a published forecast.
 
@@ -277,13 +333,17 @@
 
 **CO-HOST:** Under ten.
 
+**DAVE:** Paying riders in a driverless car in Boston by end of 2028?
+
+**CO-HOST:** Ten. And that's being generous to I-95.
+
 **DAVE:** Car-as-a-subscription normal by 2030?
 
 **CO-HOST:** Sixty-five. That's coming either way.
 
 ---
 
-## Verdict and homework (8:30)
+## Verdict and homework (9:45)
 
 **DAVE:** So, is this the future of driving?
 
@@ -347,6 +407,9 @@ City and metro areas are approximate Census total-area figures **from memory, no
 | Zones | Texas: Austin, Dallas, Houston, Fort Worth, San Antonio. Florida: Miami, Orlando, Tampa. Tesla can redraw zones and hold the car for weather. | Medium-high |
 | California | Bay Area service still runs with a safety driver. No driverless permit found. | Medium-high |
 | Earning on Robotaxi network | Prohibited for personal Cybercabs, reportedly until at least Q2 2027 | Medium |
+| Driverless trains | Fully driverless (GoA4) metros run in Vancouver (SkyTrain, since 1985), Singapore, Sydney Metro, Copenhagen, Dubai and others, all on segregated, fenced track. "Most trains still have a driver" is true worldwide. US mainline trains carry crews. | High (metros). Medium for "most". |
+| Volvo kangaroos | 2017, Volvo XC90 prototypes in Canberra. Its Large Animal Detection was built for moose. It used the ground as a distance reference, so a hopping roo looks further away mid-air, then closer on landing. After 18 months studying roos at Tidbinbilla, there was no reliable fix (Volvo's David Pickett to ABC). Volvo didn't "recall" anything. It was test prototypes. | High |
+| Boston | Massachusetts has no law allowing driverless operation. Testing needs a human safety driver and MassDOT approval. As of Oct 2026, no robotaxi carries paying riders in the state. Boston City Council held AV ordinance hearings (July and Oct 2026). The city's Chief of Streets said Waymo hadn't shown it could handle Boston's complexity. Waymo has mapped Boston with human drivers and lists it as "coming soon". AV bills are stuck in committee. | Medium-high |
 | Federal rule by 2028 (board) | **Our own prediction.** Nothing in the reporting says a federal rule is coming. | n/a |
 
 ---
@@ -355,13 +418,14 @@ City and metro areas are approximate Census total-area figures **from memory, no
 
 - 0:00 No wheel. No pedals. No say.
 - 0:30 You can't take over
-- 1:45 Who let this happen? (Texas, Florida, and the solar panel)
-- 3:45 The $299 kill switch
-- 4:45 The Carrie Bradshaw car
-- 5:30 The family test
-- 6:15 Who's it actually for?
-- 7:00 Probability Board
-- 8:30 Verdict
+- 1:30 It only knows what it's seen (trains, kangaroos and Massholes)
+- 3:00 Who let this happen? (Texas, Florida, and the solar panel)
+- 5:00 The $299 kill switch
+- 6:00 The Carrie Bradshaw car
+- 6:45 The family test
+- 7:30 Who's it actually for?
+- 8:15 Probability Board
+- 9:45 Verdict
 
 ## Show notes / site excerpt
 
@@ -394,6 +458,12 @@ An empty driver's side with a big gap where the wheel should be, and three words
 - Basenor: [Robotaxi coverage, city by city](https://www.basenor.com/blogs/news/tesla-robotaxi-coverage-city-by-city-8-numbers-that-matter)
 - Wikipedia: [Tesla Robotaxi](https://en.wikipedia.org/wiki/Tesla_Robotaxi)
 - Wikipedia: [Tesla Cybercab](https://en.wikipedia.org/wiki/Tesla_Cybercab)
+- WEF / ABC: [Kangaroos are confusing self-driving cars](https://www.weforum.org/stories/nature-and-biodiversity/engineers-testing-volvo-s-driverless-technology-have-hit-a-problem-kangaroos/)
+- Digital Trends: [Volvo kangaroo detection](https://digitaltrends.com/cars/volvo-kangaroo-detection-news-details-tech)
+- Wikipedia: [List of driverless train systems](https://en.wikipedia.org/wiki/List_of_driverless_train_systems)
+- Boston.com: [Waymo wants to expand into Boston. Massachusetts law isn't ready](https://www.boston.com/news/business/2026/02/06/waymo-wants-to-expand-into-boston-massachusetts-law-isnt-ready/)
+- Autonomous Boston: [Why Massachusetts has no AV law](https://autonomousboston.com/massachusetts/why-no-av-law)
+- Daily Hampshire Gazette: [Getting ahead of the driverless era in Massachusetts](https://gazettenet.com/2026/11/27/getting-ahead-of-the-driverless-era-in-massachusetts/)
 - Drive Tesla Canada: [Cybercab begins interstate rides in Austin](https://driveteslacanada.ca/?p=126876)
 - Electrek: [Cybercab crashes and the speed problem](https://electrek.co/2026/11/16/tesla-cybercab-crashes-speed-problem/)
 - Spectrum News: [New Texas AV law takes effect end of May](https://spectrumlocalnews.com/tx/austin/news/2026/05/12/changes-coming-to-avs)
