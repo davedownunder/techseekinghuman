@@ -27,7 +27,7 @@
 | Riding alone at 18+ | Only one secondary report says this. Tesla's own pages don't state it. | Low |
 | Sending it empty | **Unconfirmed.** I found no source saying an owner can send it empty to pick someone up and bring it back. | Unknown |
 | Owner remote control | There's no evidence an owner can steer or drive it remotely. Help comes only from Tesla's remote assistance. | Medium |
-| Zone sizes | Austin ~443 sq mi (after a recent expansion from ~272). Dallas ~150 sq mi (some sources say 81). Miami ~59 sq mi. One analysis found Austin's *usable* area was about 41% smaller than advertised. These figures come mostly from community trackers, not Tesla. | Medium |
+| Zone sizes | San Antonio ~274, Houston ~254, Fort Worth ~144, Orlando ~26, Tampa ~24 sq mi. Austin ~443 sq mi (after a recent expansion from ~272). Dallas ~150 sq mi (some sources say 81). Miami ~59 sq mi. One analysis found Austin's *usable* area was about 41% smaller than advertised. These figures come mostly from community trackers, not Tesla. | Medium |
 | San Francisco / California | **Not included.** Tesla's Bay Area service still runs with a safety driver, and I found no driverless permit. The personal Cybercab is Texas and Florida only. | Medium-high |
 | Range / charging | **Sources conflict.** Range is roughly 280–290 miles. Charging is reported as either DC fast charging only or inductive only. Most sources agree there's no onboard AC charger, so you can't charge it at home. | **Low: don't state specs on air** |
 
@@ -154,11 +154,61 @@ Lines are a guide, not a cage. Riff where it feels natural. The **[ON SCREEN]** 
 
 **CO-HOST:** Eight's more than I expected.
 
-**DAVE:** But "city" is generous. It isn't the whole city, it's a geofence drawn inside it. Austin's the biggest, at about 440 square miles. Miami's is about 60. And one analysis found the area Tesla could actually serve in Austin was about 40% smaller than the map they advertised.
+**DAVE:** But "city" means something different in every one of them. It's a geofence, a line Tesla draws on a map. Inside it, the car drives. Outside it, the car parks.
+
+**CO-HOST:** So how much of the city is actually workable? My assumption is this is for someone wealthy, living inner city.
+
+**DAVE:** I ran the numbers. I compared each zone with the city limits, and then with the wider metro area, which is where people actually live.
+
+**[ON SCREEN: the zone table below, one row at a time]**
+
+**DAVE:** Let's start with Florida. Tampa's zone is about 24 square miles. The city of Tampa is about 175. So that's roughly 14% of the city.
+
+**CO-HOST:** Fourteen percent?
+
+**DAVE:** Orlando's about 22% of the city. Miami's zone is roughly the size of the City of Miami. But Miami-Dade County is about 2,400 square miles, so the zone is a few percent of it.
+
+**CO-HOST:** So in Florida it really *is* a downtown car.
+
+**DAVE:** In Florida, yes. Texas is different. Austin's zone is about 440 square miles. That's actually *bigger* than the City of Austin.
+
+**CO-HOST:** Wait, really?
+
+**DAVE:** It spills past the city limits into the suburbs. San Antonio's covers about half the city. Dallas, Houston and Fort Worth cover roughly 40% of theirs.
+
+**CO-HOST:** Okay, that's more than I thought.
+
+**DAVE:** But zoom out to the metro area and it shrinks. Austin's metro is over 4,000 square miles, so the zone is about 10% of it. For Dallas–Fort Worth, Houston and San Antonio, it's single digits.
+
+**CO-HOST:** And those are the zones *Tesla* advertises.
+
+**DAVE:** Right. An independent geofence tracker checked where you can actually get picked up at your door. Across six cities, it was about 69% of what Tesla advertises. Electrek reckons San Antonio's real number is more like 160 to 210 square miles, not 274, and the airport's already off the table.
 
 **CO-HOST:** So when people ask how many roads are mapped...
 
-**DAVE:** The honest answer is: only the ones inside Tesla's lines. Outside the zone, it parks. No road trip to the coast. No visiting the in-laws two states over. And Tesla can redraw the lines, or hold the car for weather or road conditions.
+**DAVE:** The honest answer is: only the ones inside Tesla's lines, and not even all of those. Outside the zone, it parks. No road trip to the coast. No visiting the in-laws two states over. And Tesla can redraw the lines, or hold the car for weather or road conditions.
+
+**CO-HOST:** So let me get this straight. It's a two-seater. You live downtown, you're well paid, and you mostly go between your apartment, the office, brunch and dinner.
+
+**DAVE:** Yes.
+
+**CO-HOST:** So this is the Carrie Bradshaw car.
+
+**DAVE:** *(laughs)* The Sex and the City car.
+
+**CO-HOST:** Think about it. Single, or a couple. No kids. Lives in the middle of the city. Never actually drives. Just needs to get from the apartment to the bar in good shoes.
+
+**DAVE:** Except Carrie lived in Manhattan, and New York isn't on the list.
+
+**CO-HOST:** So it's the Carrie Bradshaw car, if Carrie lived in Tampa.
+
+**DAVE:** And had $299 a month left over after the shoes.
+
+**CO-HOST:** She'd have it. She'd have to give up a pair of Manolos.
+
+**DAVE:** But honestly, that's the profile. In Florida, it's an inner-city car for a well-off single person or couple. In Austin, it reaches the inner suburbs. Nowhere does it reach the outer suburbs, where the families with three kids and two soccer bags actually live.
+
+**CO-HOST:** Which is the next thing I want to talk about.
 
 **CO-HOST:** And for everyone listening in Australia, or the UK...
 
@@ -169,6 +219,23 @@ Lines are a guide, not a cage. Riff where it feels natural. The **[ON SCREEN]** 
 **DAVE:** Most reports say no. There's no onboard AC charger. The charging specs are honestly a bit murky, so the simple version is: it charges where *Tesla* says it charges.
 
 **[ON SCREEN: map of Texas + Florida with the 8 cities lit, everything else greyed out]**
+
+### How much of the city works: on-screen table
+
+| City | Tesla zone (advertised) | City limits* | Zone vs city | Metro / county* | Zone vs metro |
+|---|---|---|---|---|---|
+| Austin | ~443 sq mi | ~325 sq mi | **>100%** (spills into suburbs) | ~4,300 sq mi (metro) | ~10% |
+| San Antonio | ~274 sq mi | ~505 sq mi | ~54% | ~7,400 sq mi (metro) | ~4% |
+| Houston | ~254 sq mi | ~670 sq mi | ~38% | ~9,400 sq mi (metro) | ~3% |
+| Dallas | ~150 sq mi | ~385 sq mi | ~39% | ~9,300 sq mi (DFW metro, shared) | ~3% with Fort Worth |
+| Fort Worth | ~144 sq mi | ~355 sq mi | ~40% | (DFW, above) | |
+| Miami | ~59 sq mi | ~56 sq mi | ~100% | ~2,400 sq mi (Miami-Dade County) | ~2–3% |
+| Orlando | ~26 sq mi | ~119 sq mi | ~22% | ~1,000 sq mi (Orange County) | ~3% |
+| Tampa | ~24 sq mi | ~175 sq mi | ~14% | ~1,270 sq mi (Hillsborough County) | ~2% |
+
+\* **Check before recording.** City and metro areas are approximate Census total-area figures from memory, not looked up for this episode. Total area includes water, which flatters the coastal cities: Miami, Tampa and the counties. Zone sizes are Tesla's advertised figures as reported by Not a Tesla App, Electrek, Basenor and Wikipedia. An independent tracker found door-to-door pickups cover about **69%** of the advertised area across six cities (555 of 810 sq mi). Dallas is listed as 81 sq mi in some older sources.
+
+**Talking point:** the zones are *not* all tiny inner-city circles. Austin's is bigger than the city itself. But at the metro level, which is where people actually live, every zone covers about a tenth of the area or less.
 
 ---
 
@@ -247,6 +314,8 @@ Lines are a guide, not a cage. Riff where it feels natural. The **[ON SCREEN]** 
 **DAVE:** That's not a mass-market car.
 
 **CO-HOST:** It's a pilot programme with a price tag.
+
+**DAVE:** For Carrie Bradshaw. In Tampa.
 
 ---
 
@@ -351,7 +420,7 @@ Lines are a guide, not a cage. Riff where it feels natural. The **[ON SCREEN]** 
 - 1:00 What you're actually buying
 - 2:30 The $299 subscription
 - 4:30 You can't take over
-- 6:00 Where it works, and where it doesn't
+- 6:00 How much of the city actually works (the Carrie Bradshaw car)
 - 7:30 The family test: can your 13-year-old ride alone?
 - 9:00 Who it's actually for (hint: not SF tech bros)
 - 11:00 Is this how ownership works now?
@@ -384,6 +453,9 @@ The Cybercab parked with a padlock or "$299/mo" tag where the steering wheel sho
 - Tesla: [Cybercab FAQ](https://www.tesla.com/support/robotaxi/cybercab) and [Autonomy Subscription Agreement](https://www.tesla.com/configurator/api/v4/terms?locale=en_US&model=cc&saleType=Sale&category=autonomy_subs)
 - TechCrunch: [No little kids allowed](https://techcrunch.com/2026/09/04/no-little-kids-allowed-and-other-new-info-about-teslas-cybercab/)
 - Not a Tesla App: [Robotaxi markets and their actual sizes](https://www.notateslaapp.com/news/4748/teslas-active-robotaxi-markets-and-their-sizes)
+- Electrek: [San Antonio launch, 274 sq mi on paper](https://electrek.co/2026/11/09/tesla-robotaxi-san-antonio-launch-geofence/)
+- EV Wire: [Door-to-door pickups cover 69% of advertised geofence](https://evwire.com/p/tesla-robotaxi-geofence-tracker-door-to-door-pickups-69-percent-waymo-houston)
+- Basenor: [Robotaxi coverage, city by city](https://www.basenor.com/blogs/news/tesla-robotaxi-coverage-city-by-city-8-numbers-that-matter)
 - Wikipedia: [Tesla Robotaxi](https://en.wikipedia.org/wiki/Tesla_Robotaxi)
 - Wikipedia: [Tesla Cybercab](https://en.wikipedia.org/wiki/Tesla_Cybercab)
 
