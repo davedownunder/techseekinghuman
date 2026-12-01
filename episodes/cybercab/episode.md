@@ -540,7 +540,6 @@ An empty driver's side with a big gap where the wheel should be, and three words
 - Spectrum News: [New Texas AV law takes effect end of May](https://spectrumlocalnews.com/tx/austin/news/2026/05/12/changes-coming-to-avs)
 - Dockduty: [Texas robotaxi law: SB 2205 and SB 2807](https://dockduty.com/blog/texas-robotaxi-law.html)
 - Dockduty: [Robotaxi laws by state](https://dockduty.com/robotaxi-laws-by-state.html)
-- Dockduty: [Robotaxi laws by state 2026](https://dockduty.com/robotaxi-laws-by-state.html)
 - Safe Self Drive: [Self-driving car laws, all 50 states](https://safeselfdrive.org/self-driving-car-laws-by-state/)
 - LawSignals: [Autonomous vehicle laws by state](https://lawsignals.com/ai-legislation/autonomous-vehicle-laws)
 - Solcountry: [Balcony solar laws by state](https://solcountry.com/tracker)
