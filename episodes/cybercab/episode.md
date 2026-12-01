@@ -1,7 +1,7 @@
 # No Wheel. No Pedals. No Say. The $30,000 Cybercab.
 
 **Tech Seeking Human: Future Probability 03 (two-host episode, punchy cut)**
-**Runtime target:** about 10 minutes, roughly 1,450 spoken words. Timestamps are estimates, so re-time after the edit.
+**Runtime target:** about 8–9 minutes, roughly 1,150 spoken words. Timestamps are estimates, so re-time after the edit.
 **Status:** ready to record. Check the fact sheet on the day you record, because Tesla can change these terms with a month's notice.
 
 **Style note:** short lines and no speeches. If a line runs past two sentences, cut it. Leave the jokes room to breathe and nothing else.
