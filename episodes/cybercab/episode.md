@@ -1,441 +1,377 @@
-# You Can Buy a Cybercab Now. But Do You Own It?
+# No Wheel. No Pedals. No Say. The $30,000 Cybercab.
 
-**Tech Seeking Human: Future Probability 03 (two-host episode)**
-**Runtime target:** about 14–16 minutes, roughly 2,000 spoken words (timestamps are estimates; re-time after the edit)
-**Status:** draft script, ready to record. Check the facts below again on the day you record, because Tesla can change these terms with a month's notice.
+**Tech Seeking Human: Future Probability 03 (two-host episode, punchy cut)**
+**Runtime target:** about 10 minutes, roughly 1,450 spoken words. Timestamps are estimates, so re-time after the edit.
+**Status:** ready to record. Check the fact sheet on the day you record, because Tesla can change these terms with a month's notice.
 
----
-
-## Fact sheet (check before recording)
-
-| | What's reported | Confidence |
-|---|---|---|
-| Price | **$29,990** before delivery fees and taxes. Note: it is *not* $29k. | High |
-| Subscription | **$299 a month** "Autonomy Subscription", which is mandatory. The first month is included in the purchase price. Note: it is *not* $295. | High |
-| Deposit | $1,000, non-refundable | High |
-| Who can buy | Invite only. One car per invited customer, for personal use only. | High |
-| Seats | 2 passengers. No steering wheel, no pedals. | High |
-| If you stop paying | Tesla's terms: *"Your Cybercab will not operate without an active Autonomy Subscription."* | High |
-| Price changes | Tesla can reprice with one month's notice, and can suspend or terminate the subscription | High |
-| Strikes | Three or more "strikeouts" for improper or unsafe use mean a one-week suspension, and the car can't operate during that week | Medium |
-| Where it drives | Only inside Tesla's Robotaxi service areas. Texas: Austin, Dallas, Houston, Fort Worth, San Antonio. Florida: Miami, Orlando, Tampa. Tesla can change these zones and can restrict operation for weather, road conditions or safety. | Medium-high |
-| Delivery | Has to be accepted in a Texas city. First deliveries are listed for Austin, slated for December 2026. | Medium |
-| Earning money | Owners can't put it on the Robotaxi network or rent it out. Reports say that restriction holds until at least Q2 2027. | Medium |
-| Musk's response | Told MKBHD the fee is too high and "should match the cost of" FSD plus connectivity on other Teslas, which works out to roughly $115 a month. **Nothing has been changed yet.** | Medium (I've only seen this secondhand) |
-| Regulators | NHTSA Audit Query AQ26002, opened in early September 2026 when public rides began in Austin. It asks how a car with no wheel or pedals self-certified against federal safety standards. FMVSS 135 says service brakes are "activated by means of a foot control". No finding against the car so far, and service hasn't been halted. | High |
-| Kids | Tesla's Cybercab FAQ says **under-13s are not permitted** to ride. **13–17s must be accompanied by an adult.** The subscription agreement's wording on under-13s is softer ("advises against", adult must be present), but neither allows a child to ride alone. The terms also cap it at **two riders**. | High |
-| Riding alone at 18+ | Only one secondary report says this. Tesla's own pages don't state it. | Low |
-| Sending it empty | **Unconfirmed.** I found no source saying an owner can send it empty to pick someone up and bring it back. | Unknown |
-| Owner remote control | There's no evidence an owner can steer or drive it remotely. Help comes only from Tesla's remote assistance. | Medium |
-| Zone sizes | San Antonio ~274, Houston ~254, Fort Worth ~144, Orlando ~26, Tampa ~24 sq mi. Austin ~443 sq mi (after a recent expansion from ~272). Dallas ~150 sq mi (some sources say 81). Miami ~59 sq mi. One analysis found Austin's *usable* area was about 41% smaller than advertised. These figures come mostly from community trackers, not Tesla. | Medium |
-| San Francisco / California | **Not included.** Tesla's Bay Area service still runs with a safety driver, and I found no driverless permit. The personal Cybercab is Texas and Florida only. | Medium-high |
-| Range / charging | **Sources conflict.** Range is roughly 280–290 miles. Charging is reported as either DC fast charging only or inductive only. Most sources agree there's no onboard AC charger, so you can't charge it at home. | **Low: don't state specs on air** |
-
-**5-year maths:** $29,990 + (59 × $299) = **$47,631** before tax, insurance, charging and registration. Over 60 months the subscription alone is $17,940, which is 60% of the sticker price again.
-
----
+**Style note:** short lines and no speeches. If a line runs past two sentences, cut it. Leave the jokes room to breathe and nothing else.
 
 ## Hosts
 
-- **DAVE:** has read the fine print. Brings the numbers, plays it straight, and gives Tesla credit where it's due.
-- **CO-HOST:** the parent and the sceptic. Asks what the audience is thinking. *(Replace "CO-HOST" with your co-host's name. It's a straight find-and-replace.)*
-
-Lines are a guide, not a cage. Riff where it feels natural. The **[ON SCREEN]** cues are for the edit.
+- **DAVE:** has read the fine print. Brings the facts, keeps it fair.
+- **CO-HOST:** the parent and the sceptic, and the outrage. *(Replace "CO-HOST" with your co-host's name. It's a straight find-and-replace.)*
 
 ---
 
 ## Cold open (0:00)
 
-**DAVE:** Twenty-nine thousand, nine hundred and ninety dollars.
+**CO-HOST:** No steering wheel.
 
-**CO-HOST:** For?
+**DAVE:** Nope.
 
-**DAVE:** A brand-new Tesla Cybercab. Two seats, no steering wheel, no pedals. You can buy one now.
+**CO-HOST:** No accelerator.
 
-**CO-HOST:** Okay, that's actually cheap for a new EV. What's the catch?
+**DAVE:** Nope.
 
-**DAVE:** There's a line in the contract. Quote: *"Your Cybercab will not operate without an active Autonomy Subscription."*
+**CO-HOST:** No brakes.
 
-**CO-HOST:** And the subscription is...
+**DAVE:** It *has* brakes. You just can't touch them.
 
-**DAVE:** Two hundred and ninety-nine dollars a month.
+**CO-HOST:** That's worse!
 
-**CO-HOST:** So if I stop paying...
+**DAVE:** Thirty thousand dollars. Tesla's Cybercab. On sale now.
 
-**DAVE:** You own a thirty-thousand-dollar couch. And you can't drive it home, because there's nothing to drive it *with*.
+**CO-HOST:** For a car I can't drive.
 
-**CO-HOST:** So is this the future of driving, or the future of renting something you paid full price for?
-
-**DAVE:** That's the episode.
+**DAVE:** For a car you can't drive.
 
 **[STING / TITLE]**
 
 ---
 
-## 1. What you're actually buying (1:00)
+## 1. You can't take over (0:30)
 
-**CO-HOST:** Start me at the beginning. What is it?
+**CO-HOST:** This is the weirdest thing I've ever heard of. You buy a car, and you have zero control over it.
 
-**DAVE:** Two seats and a decent boot. No wheel, no pedals, no mirrors. You get in, tell it where you're going, and it goes. Until a couple of weeks ago, the only way to ride one was to hail it as a robotaxi in Austin. Since mid-November, Tesla's been inviting selected customers to buy one.
+**DAVE:** Fully robotic. You get in, you say where, it goes.
 
-**CO-HOST:** Inviting?
+**CO-HOST:** And when something goes wrong? A kid runs out. A dog. A kangaroo.
 
-**DAVE:** Invite only, one per person, personal use only. You put down a $1,000 deposit, and you don't get it back.
+**DAVE:** It's Texas, so maybe an armadillo.
 
-**CO-HOST:** So thirty grand, cheaper than a Model 3. That's the headline everyone ran with.
+**CO-HOST:** A cop waving you through a red light. A flooded road. What do I do?
 
-**DAVE:** Right. But notice what the thirty grand buys you. You're buying the *hardware*. The ability to actually *move* is sold separately.
+**DAVE:** You wait. You press a button for Tesla's remote assistance. Or you get out.
+
+**CO-HOST:** That's it?
+
+**DAVE:** That's it. There's nothing to grab.
+
+**CO-HOST:** In every car I've ever owned, the last line of defence is *me*.
+
+**DAVE:** In this one, the last line of defence is the software. Plus a support team somewhere else.
+
+**CO-HOST:** And it's not doing 20 in a car park. How fast does it go?
+
+**DAVE:** It's started taking passengers on interstates in Austin. One rider filmed it doing 55 miles an hour, in the rain.
+
+**CO-HOST:** Fifty-five. No human in control. With people walking across the road.
+
+**DAVE:** That's the product.
 
 ---
 
-## 2. The subscription: $299, or it doesn't move (2:30)
+## 2. Who let this happen? (1:45)
 
-**CO-HOST:** Hang on. Every Tesla has a self-driving subscription. I can cancel FSD on a Model Y and just... drive.
+**CO-HOST:** Here's what I can't get past. It's only Texas and Florida.
 
-**DAVE:** Exactly. On every other Tesla it's an optional extra. On the Cybercab, the software *is* the driver. There's no "yourself" option. So the subscription isn't a feature, it's the ignition key, rented by the month.
+**DAVE:** Eight cities. Austin, Dallas, Houston, Fort Worth, San Antonio. Miami, Orlando, Tampa.
+
+**CO-HOST:** Is that a coincidence?
+
+**DAVE:** No. Those are two of the most permissive states in the country for driverless cars.
+
+**CO-HOST:** How permissive?
+
+**DAVE:** Texas passed a law back in 2017 that allowed driverless cars with no safety driver, and it banned cities from writing their own rules. So Austin can't say no.
+
+**CO-HOST:** The city where it's driving can't say no?
+
+**DAVE:** Can't. This year Texas added a permit for commercial fleets. But personal-use vehicles are exempt.
+
+**CO-HOST:** So if I *own* one...
+
+**DAVE:** No state permit needed.
+
+**CO-HOST:** And Florida?
+
+**DAVE:** Florida's law lets a fully autonomous car drive with no human in it, and there's no state permit at all.
+
+**CO-HOST:** And Tesla just happens to be headquartered in...
+
+**DAVE:** Austin. And the Cybercab's built in Austin.
+
+**CO-HOST:** Not a coincidence.
+
+**DAVE:** Not a coincidence.
+
+**CO-HOST:** What about the federal government? Someone signed off on a car with no brake pedal.
+
+**DAVE:** That's the thing. Nobody signs off in advance. In the US, carmakers *self-certify*. Tesla says it meets the safety standards, and the regulator checks afterwards.
+
+**CO-HOST:** And did they check?
+
+**DAVE:** They're checking now. NHTSA opened an audit in September, the day public rides started. The federal brake rule says brakes are "activated by means of a foot control".
+
+**CO-HOST:** There's no foot!
+
+**DAVE:** There's no foot. No finding against Tesla yet, and the cars are still running.
+
+**CO-HOST:** Okay, here's what makes me crazy. I can't plug a solar panel into my balcony.
+
+**DAVE:** In most of America, you can't. About ten states have passed laws allowing plug-in balcony solar.
+
+**CO-HOST:** Is Texas one of them?
+
+**DAVE:** No.
+
+**CO-HOST:** Florida?
+
+**DAVE:** No.
+
+**CO-HOST:** So in Texas, a robot car with no brake pedal can do 55 on the interstate, no permit. But a solar panel on my balcony is a step too far.
+
+**DAVE:** Put like that...
+
+**CO-HOST:** It's the Wild West.
+
+**DAVE:** I'll give Tesla's side one line, to be fair. Humans kill about 40,000 people a year on American roads. The bet is that software ends up safer than us.
+
+**CO-HOST:** Maybe. But "ends up" is doing a lot of work. And right now they're testing that bet on public streets.
+
+**DAVE:** With pedestrians who never signed anything.
+
+---
+
+## 3. The $299 kill switch (3:45)
+
+**CO-HOST:** Okay. Thirty grand. Then what?
+
+**DAVE:** Then $299 a month. Mandatory. The contract says, quote, *"Your Cybercab will not operate without an active Autonomy Subscription."*
+
+**CO-HOST:** So if I stop paying...
+
+**DAVE:** It's a thirty-thousand-dollar couch.
 
 **CO-HOST:** Can they change the price?
 
-**DAVE:** With a month's notice, yes. They can also suspend you. Three "strikeouts" for improper or unsafe use, and it's parked for a week. And they can terminate it outright.
+**DAVE:** With a month's notice. They can suspend you for a week after three strikes for "unsafe use". Or they can cut you off.
 
-**CO-HOST:** Run the five-year number for me.
+**CO-HOST:** Five-year cost?
 
-**DAVE:** The car is $29,990. The first month's included, so 59 more months at $299 is about $17,600. You're at roughly **$47,600** before insurance, tax or a single kilowatt-hour of charging.
+**DAVE:** About forty-seven and a half thousand dollars. Before insurance, tax or charging.
 
-**CO-HOST:** That's not a thirty-thousand-dollar car anymore.
+**CO-HOST:** Not a thirty-grand car.
 
-**DAVE:** No. And that's if the price never goes up, and the contract says it can. To be fair, Elon told Marques Brownlee the fee is too high. He said it should match FSD plus connectivity on other Teslas, which is about $115 a month.
+**DAVE:** Elon told MKBHD the fee's too high. But nothing's changed yet.
 
-**CO-HOST:** So it's coming down?
+**CO-HOST:** A tweet isn't a price.
 
-**DAVE:** As we record this, nothing has changed. A tweet isn't a price.
-
-**[ON SCREEN: 5-year cost bar: car $29,990 | subscription ~$17,640 | total ~$47,630]**
+**[ON SCREEN: $29,990 + ~$17,640 = ~$47,630 over five years]**
 
 ---
 
-## 3. You can't take over (4:30)
+## 4. The Carrie Bradshaw car (4:45)
 
-**CO-HOST:** This is the bit that genuinely freaks me out. No steering wheel. What happens when something goes weird?
+**CO-HOST:** Where does it actually work?
 
-**DAVE:** Give me a "weird".
+**DAVE:** Only inside Tesla's lines. In Tampa, that's about 14% of the city. In Orlando, 22%.
 
-**CO-HOST:** A cop waving you through a red light. A flooded road. A car park where the lines have worn off. A school fete where they've closed the street.
+**CO-HOST:** Tiny.
 
-**DAVE:** In any car you've owned, you grab the wheel. In this one, you can wait, you can call Tesla's remote assistance, or you can get out.
+**DAVE:** Austin's the exception, where it's actually bigger than the city. But at the metro level, every zone is around a tenth of the area or less.
 
-**CO-HOST:** In a robotaxi I don't care, I'll just book another one.
+**CO-HOST:** And outside the line?
 
-**DAVE:** That's the key difference. In a robotaxi it's someone else's car and someone else's problem. When you *own* it, it's *your* car stuck in *your* driveway, and you've got no way to fix it.
+**DAVE:** It parks.
 
-**CO-HOST:** Are regulators even okay with this?
+**CO-HOST:** So it's two seats. Downtown. Well paid. Apartment, office, brunch, bar.
 
-**DAVE:** They're asking. In September, NHTSA, the US vehicle safety regulator, opened an audit into how Tesla self-certified a car with no manual controls. The federal brake standard literally says brakes are "activated by means of a foot control".
+**DAVE:** Yep.
 
-**CO-HOST:** And there's no foot control.
+**CO-HOST:** It's the Carrie Bradshaw car.
 
-**DAVE:** There's no foot control. To be clear, there's no finding against Tesla and the cars are still running. But it's an open question, and if you buy one, you're buying into that question.
+**DAVE:** Except Carrie lived in Manhattan, and New York's not on the list.
 
----
+**CO-HOST:** Carrie Bradshaw, if she lived in Tampa.
 
-## 4. Where you can use it, and where you can't (6:00)
+**DAVE:** And gave up a pair of Manolos a month.
 
-**CO-HOST:** Okay, here's my bet. This launches in San Francisco, for tech bros who earn way too much money and want to answer emails on the commute.
-
-**DAVE:** That's what I assumed too. We were both wrong.
-
-**CO-HOST:** Really?
-
-**DAVE:** It's not in California at all. Tesla's Bay Area service still has a safety driver in the seat. They don't have the driverless approval there. The personal Cybercab is Texas and Florida only.
-
-**CO-HOST:** Which cities?
-
-**DAVE:** In Texas: Austin, Dallas, Houston, Fort Worth, San Antonio. In Florida: Miami, Orlando, Tampa. Eight cities, two states.
-
-**CO-HOST:** Eight's more than I expected.
-
-**DAVE:** But "city" means something different in every one of them. It's a geofence, a line Tesla draws on a map. Inside it, the car drives. Outside it, the car parks.
-
-**CO-HOST:** So how much of the city is actually workable? My assumption is this is for someone wealthy, living inner city.
-
-**DAVE:** I ran the numbers. I compared each zone with the city limits, and then with the wider metro area, which is where people actually live.
-
-**[ON SCREEN: the zone table below, one row at a time]**
-
-**DAVE:** Let's start with Florida. Tampa's zone is about 24 square miles. The city of Tampa is about 175. So that's roughly 14% of the city.
-
-**CO-HOST:** Fourteen percent?
-
-**DAVE:** Orlando's about 22% of the city. Miami's zone is roughly the size of the City of Miami. But Miami-Dade County is about 2,400 square miles, so the zone is a few percent of it.
-
-**CO-HOST:** So in Florida it really *is* a downtown car.
-
-**DAVE:** In Florida, yes. Texas is different. Austin's zone is about 440 square miles. That's actually *bigger* than the City of Austin.
-
-**CO-HOST:** Wait, really?
-
-**DAVE:** It spills past the city limits into the suburbs. San Antonio's covers about half the city. Dallas, Houston and Fort Worth cover roughly 40% of theirs.
-
-**CO-HOST:** Okay, that's more than I thought.
-
-**DAVE:** But zoom out to the metro area and it shrinks. Austin's metro is over 4,000 square miles, so the zone is about 10% of it. For Dallas–Fort Worth, Houston and San Antonio, it's single digits.
-
-**CO-HOST:** And those are the zones *Tesla* advertises.
-
-**DAVE:** Right. An independent geofence tracker checked where you can actually get picked up at your door. Across six cities, it was about 69% of what Tesla advertises. Electrek reckons San Antonio's real number is more like 160 to 210 square miles, not 274, and the airport's already off the table.
-
-**CO-HOST:** So when people ask how many roads are mapped...
-
-**DAVE:** The honest answer is: only the ones inside Tesla's lines, and not even all of those. Outside the zone, it parks. No road trip to the coast. No visiting the in-laws two states over. And Tesla can redraw the lines, or hold the car for weather or road conditions.
-
-**CO-HOST:** So let me get this straight. It's a two-seater. You live downtown, you're well paid, and you mostly go between your apartment, the office, brunch and dinner.
-
-**DAVE:** Yes.
-
-**CO-HOST:** So this is the Carrie Bradshaw car.
-
-**DAVE:** *(laughs)* The Sex and the City car.
-
-**CO-HOST:** Think about it. Single, or a couple. No kids. Lives in the middle of the city. Never actually drives. Just needs to get from the apartment to the bar in good shoes.
-
-**DAVE:** Except Carrie lived in Manhattan, and New York isn't on the list.
-
-**CO-HOST:** So it's the Carrie Bradshaw car, if Carrie lived in Tampa.
-
-**DAVE:** And had $299 a month left over after the shoes.
-
-**CO-HOST:** She'd have it. She'd have to give up a pair of Manolos.
-
-**DAVE:** But honestly, that's the profile. In Florida, it's an inner-city car for a well-off single person or couple. In Austin, it reaches the inner suburbs. Nowhere does it reach the outer suburbs, where the families with three kids and two soccer bags actually live.
-
-**CO-HOST:** Which is the next thing I want to talk about.
-
-**CO-HOST:** And for everyone listening in Australia, or the UK...
-
-**DAVE:** You can't use it at all. Not yet.
-
-**CO-HOST:** Can I at least charge it at home?
-
-**DAVE:** Most reports say no. There's no onboard AC charger. The charging specs are honestly a bit murky, so the simple version is: it charges where *Tesla* says it charges.
-
-**[ON SCREEN: map of Texas + Florida with the 8 cities lit, everything else greyed out]**
-
-### How much of the city works: on-screen table
-
-| City | Tesla zone (advertised) | City limits* | Zone vs city | Metro / county* | Zone vs metro |
-|---|---|---|---|---|---|
-| Austin | ~443 sq mi | ~325 sq mi | **>100%** (spills into suburbs) | ~4,300 sq mi (metro) | ~10% |
-| San Antonio | ~274 sq mi | ~505 sq mi | ~54% | ~7,400 sq mi (metro) | ~4% |
-| Houston | ~254 sq mi | ~670 sq mi | ~38% | ~9,400 sq mi (metro) | ~3% |
-| Dallas | ~150 sq mi | ~385 sq mi | ~39% | ~9,300 sq mi (DFW metro, shared) | ~3% with Fort Worth |
-| Fort Worth | ~144 sq mi | ~355 sq mi | ~40% | (DFW, above) | |
-| Miami | ~59 sq mi | ~56 sq mi | ~100% | ~2,400 sq mi (Miami-Dade County) | ~2–3% |
-| Orlando | ~26 sq mi | ~119 sq mi | ~22% | ~1,000 sq mi (Orange County) | ~3% |
-| Tampa | ~24 sq mi | ~175 sq mi | ~14% | ~1,270 sq mi (Hillsborough County) | ~2% |
-
-\* **Check before recording.** City and metro areas are approximate Census total-area figures from memory, not looked up for this episode. Total area includes water, which flatters the coastal cities: Miami, Tampa and the counties. Zone sizes are Tesla's advertised figures as reported by Not a Tesla App, Electrek, Basenor and Wikipedia. An independent tracker found door-to-door pickups cover about **69%** of the advertised area across six cities (555 of 810 sq mi). Dallas is listed as 81 sq mi in some older sources.
-
-**Talking point:** the zones are *not* all tiny inner-city circles. Austin's is bigger than the city itself. But at the metro level, which is where people actually live, every zone covers about a tenth of the area or less.
+**[ON SCREEN: zone table, below]**
 
 ---
 
-## 5. The family test (7:30)
+## 5. The family test (5:30)
 
-**CO-HOST:** Can I be the parent for a minute?
+**CO-HOST:** I've got a 13-year-old. Can I send her to soccer in it?
 
-**DAVE:** Please.
+**DAVE:** Under 13: not allowed in it at all.
 
-**CO-HOST:** Who wants a car that only fits two people? If you're a family of three, you can't even go out to dinner in it.
+**CO-HOST:** Fine, she's 13.
 
-**DAVE:** Correct. Two riders, maximum. That's in the terms.
+**DAVE:** Thirteen to seventeen: only with an adult.
 
-**CO-HOST:** But here's the dream. My 13-year-old has soccer training. I put her in the Cybercab, it drops her at the field, parks on the edge, then brings her home. I never leave my desk. *That's* what would make me buy one.
+**CO-HOST:** So I still go.
 
-**DAVE:** So I looked this up, and Tesla's rules kill that dream pretty fast.
+**DAVE:** You still go. And it's two seats, so the other kid stays home.
 
-**CO-HOST:** Go.
+**CO-HOST:** Can I drive it from my phone? Like a drone?
 
-**DAVE:** Under 13: Tesla's FAQ says not permitted in a Cybercab at all. Even with a parent.
+**DAVE:** No. Nobody drives it. Not even you.
 
-**CO-HOST:** At *all*?
+**CO-HOST:** So the car does the driving...
 
-**DAVE:** At all. 13 to 17: allowed, but only with an adult in the car.
-
-**CO-HOST:** So my 16-year-old can't go to soccer by herself either.
-
-**DAVE:** No. And it's two seats, so it's one parent and one kid. Got a second kid who also plays soccer?
-
-**CO-HOST:** Someone's walking.
-
-**DAVE:** Someone's walking.
-
-**CO-HOST:** Okay, but what if I'm at home with the app, watching, with full remote control? Like a drone. Then I'm in charge.
-
-**DAVE:** There's no evidence owners can steer it remotely at all. If something goes wrong, the help comes from Tesla's remote assistance team, not from you.
-
-**CO-HOST:** Can I at least send it home empty and call it back when training's done?
-
-**DAVE:** I couldn't confirm that's allowed for a personal Cybercab. And even if it is, she can't ride back in it alone anyway.
-
-**CO-HOST:** So the car does the driving, but I'm still doing the chaperoning.
-
-**DAVE:** That's the line. The soccer run is the one feature that would make this a *family* car, and it's exactly the one it can't do.
+**DAVE:** ...and you still do the chaperoning.
 
 ---
 
-## 6. Who is this actually for? (9:00)
+## 6. Who's it for? (6:15)
 
-**CO-HOST:** Fine. Steelman it. Who should actually buy one?
+**CO-HOST:** And young people? They can barely afford groceries.
 
-**DAVE:** Three real use cases. One: the solo commuter who lives *and* works inside Austin. Same 20 minutes, twice a day. That's a private chauffeur for about ten bucks a day plus the car. That's a real product.
+**DAVE:** Thirty grand plus $299 a month forever. That's the biggest bill after rent.
 
-**CO-HOST:** Two?
+**CO-HOST:** They'll pay per ride, or they'll get the bus.
 
-**DAVE:** People who can't, or shouldn't, drive. Older parents who've had to hand in the keys. People with disabilities. For them, this could be life changing. *(Check before recording: I haven't confirmed whether an adult with no licence can own and ride in one.)*
+**DAVE:** Can it at least earn money as a robotaxi while you sleep?
 
-**CO-HOST:** That one actually gets me.
+**CO-HOST:** Can it?
 
-**DAVE:** Three: the second car for a couple with no kids at home. It does the commute and the airport run, while the "real" car does anything with more than two people.
+**DAVE:** Not allowed. Not until at least mid-2027, reportedly.
 
-**CO-HOST:** What about the side hustle? Everyone thinks you'll send it out as a robotaxi overnight and it pays for itself.
+**CO-HOST:** So who does that leave?
 
-**DAVE:** Not allowed. The terms say personal Cybercabs can't go on Tesla's Robotaxi network or be rented out. Reports say that holds until at least Q2 2027. If that ever changes, the whole maths changes. Today, it's a cost, not an income.
+**DAVE:** Rich, single or a couple, no kids, living and working inside one of eight zones.
 
-**CO-HOST:** Here's my bigger problem. The people most comfortable with an app instead of a licence are young people. They're also the ones who can barely afford groceries. Thirty grand up front, plus $299 a month forever, at a price Tesla can change whenever it likes?
-
-**DAVE:** It'd be their biggest bill after rent.
-
-**CO-HOST:** And they're already drowning in subscriptions. Every app wants five or ten bucks a month. They're not signing up for the biggest one of their lives. They'll pay per ride, or they'll get the bus.
-
-**DAVE:** So who does that leave?
-
-**CO-HOST:** A well-paid single person or couple, with no kids at home, who lives and works inside one of eight geofences in Texas or Florida.
-
-**DAVE:** That's not a mass-market car.
-
-**CO-HOST:** It's a pilot programme with a price tag.
-
-**DAVE:** For Carrie Bradshaw. In Tampa.
+**CO-HOST:** That's not a car. That's a pilot programme with a price tag.
 
 ---
 
-## 7. The bigger question: is this how ownership works now? (11:00)
+## 7. Probability Board (7:00)
 
-**DAVE:** Can I zoom out? Because I don't think this is really about one car.
+**DAVE:** Quick-fire. These are our own calls, not a published forecast.
 
-**CO-HOST:** Go on.
+**[ON SCREEN: board reveals each row]**
 
-**DAVE:** Some carmakers already charge monthly for heated seats. We "own" movies that disappear when a licence runs out. People bought smart-home gadgets that turned into bricks when the company shut its servers.
+**DAVE:** Personal Cybercab outside Texas and Florida by end of 2027?
 
-**CO-HOST:** And this is the purest version of that yet.
+**CO-HOST:** Thirty-five percent.
 
-**DAVE:** The hardware's yours. The *function* is a service.
+**DAVE:** In California by end of 2027?
 
-**CO-HOST:** Then what's it worth second-hand? Who buys a used car that only works if they also sign Tesla's contract?
+**CO-HOST:** Twenty.
 
-**DAVE:** Good question. And what happens if your account gets flagged by mistake?
+**DAVE:** Tesla cuts the $299?
 
-**CO-HOST:** Or who's liable in a crash, when there's literally nobody who *could* have been driving?
+**CO-HOST:** Fifty-five. Elon already called it too high.
 
-**DAVE:** I don't think the answer is "never buy this". I think it's "know exactly what you're buying".
+**DAVE:** Teens allowed to ride alone by end of 2027?
 
-**CO-HOST:** Which is?
+**CO-HOST:** Fifteen. That's the one parents want, and the lawyers won't allow.
 
-**DAVE:** A membership, with a car attached.
+**DAVE:** A *federal* rule for cars with no wheel and no pedals by 2028?
 
----
+**CO-HOST:** Forty. Someone has to close this gap.
 
-## 8. Probability Board: is this the future of driving? (12:30)
+**DAVE:** No-wheel cars the majority of US sales by 2035?
 
-**DAVE:** Time for the board. These are our own judgements, not anyone's published forecast. I'll read the call, you tell me if I'm wrong.
+**CO-HOST:** Under ten.
 
-**[ON SCREEN: Probability Board, revealing each row as it's read]**
+**DAVE:** Car-as-a-subscription normal by 2030?
 
-**DAVE:** Personal Cybercabs available outside Texas and Florida by end of 2027: **35%.**
-
-**CO-HOST:** I'd go lower. They can't even get driverless approval in California.
-
-**DAVE:** Which is the next one. Personal Cybercab in California by end of 2027: **20%.**
-
-**CO-HOST:** Fine. I'll take that.
-
-**DAVE:** Tesla cuts the subscription meaningfully below $299 by end of 2027: **55%.**
-
-**CO-HOST:** Higher. The CEO already said it's too expensive on camera.
-
-**DAVE:** Saying isn't doing. I'm holding at 55.
-
-**DAVE:** Owners allowed to earn money on the Robotaxi network by end of 2027: **40%.**
-
-**CO-HOST:** That's the original pitch. They'll want it.
-
-**DAVE:** They'll want it. Insurance and regulators might not.
-
-**CO-HOST:** Here's the one I care about. Tesla allows teenagers to ride alone in a personal Cybercab by end of 2027?
-
-**DAVE:** **15%.** That's the feature parents actually want, and it's the hardest one to get past the lawyers.
-
-**DAVE:** Steering-wheel-free cars are the majority of new US car sales by 2035: **under 10%.**
-
-**CO-HOST:** Robotaxi fleets, sure. People's driveways, not that fast.
-
-**DAVE:** And last: "car as a subscription" becomes normal for new cars by 2030: **65%.**
-
-**CO-HOST:** That one's coming whether the Cybercab wins or not.
-
-**DAVE:** So, the verdict?
-
-**CO-HOST:** It's probably a glimpse of the future of *getting around*.
-
-**DAVE:** But I'm much less sure it's the future of *owning* a car.
-
-**CO-HOST:** Ride one. Don't buy one.
+**CO-HOST:** Sixty-five. That's coming either way.
 
 ---
 
-## Close and homework (14:30)
+## Verdict and homework (8:30)
 
-**DAVE:** Homework. Pull up your last three months of car spending, so fuel, parking, rego, insurance and rideshare.
+**DAVE:** So, is this the future of driving?
 
-**CO-HOST:** Then ask yourself: would you pay $299 a month to *never drive again*, inside one city, with no way to take the wheel, and with no room for your kids?
+**CO-HOST:** It's the future of *not* driving. That's the problem.
 
-**DAVE:** Tell us in the comments. Would you buy one?
+**DAVE:** It might be the future of getting around.
 
-**CO-HOST:** And parents especially, we want to hear from you.
+**CO-HOST:** But it's not the future of owning a car. Not when you can't touch the brakes, you can't leave the zone, and you can't stop paying.
+
+**DAVE:** Ride one, don't buy one.
+
+**CO-HOST:** And maybe ask your state rep why the robot car got approved before the solar panel did.
+
+**DAVE:** Homework: would you get in a car with no wheel, doing 55, with no way to stop it?
+
+**CO-HOST:** Tell us in the comments. Yes or no.
 
 **DAVE:** I'm Dave Anderson.
 
 **CO-HOST:** I'm [CO-HOST].
 
-**DAVE:** And this has been Tech Seeking Human.
-
-**BOTH:** See you next time.
+**BOTH:** This is Tech Seeking Human.
 
 ---
 
+## On-screen: how much of each city works
+
+| City | Tesla zone (advertised) | Share of city | Share of metro or county |
+|---|---|---|---|
+| Austin | ~443 sq mi | **more than the whole city** | ~10% |
+| San Antonio | ~274 | ~54% | ~4% |
+| Houston | ~254 | ~38% | ~3% |
+| Dallas | ~150 | ~39% | ~3% (with Fort Worth) |
+| Fort Worth | ~144 | ~40% | |
+| Miami | ~59 | ~100% | ~2–3% |
+| Orlando | ~26 | ~22% | ~3% |
+| Tampa | ~24 | ~14% | ~2% |
+
+City and metro areas are approximate Census total-area figures **from memory, not looked up**. Check them before using this graphic. Total area includes water, which flatters the coastal cities. Zone sizes are Tesla's advertised figures, as reported. An independent tracker found door-to-door pickups cover about 69% of the advertised area across six cities.
+
+---
+
+## Fact sheet (check before recording)
+
+| Claim on air | What's reported | Confidence |
+|---|---|---|
+| No wheel, no pedals | No steering wheel, accelerator or brake pedal. **It does have brakes**: they're controlled by software, so don't say "no brakes" as fact. That's why the cold open has Dave correct the co-host. | High |
+| $29,990 / $299 a month | The subscription is mandatory, and the first month is included. A $1,000 non-refundable deposit. Invite only, one per person. | High |
+| Stops if you stop paying | *"Your Cybercab will not operate without an active Autonomy Subscription."* Tesla can reprice with a month's notice. Three strikes means a one-week suspension. Tesla can terminate. | High |
+| 5-year cost ~$47,600 | $29,990 + 59 × $299 = $47,631 | High (arithmetic) |
+| Musk to MKBHD | Called the fee "too high". It should match FSD plus connectivity, about $115. No change made. | Medium (secondhand) |
+| Can't take over | No owner remote driving found. Help comes only from Tesla's remote assistance. | Medium |
+| 55 mph on interstate | Cybercab has started interstate rides in Austin. **One rider's video** showed 55 mph in the rain (Drive Tesla Canada). Electrek reports the Robotaxi service has largely avoided highways like MoPac and US-183. No official top speed found. | Medium-low. Say "one rider filmed it", as the script does. |
+| Texas law | SB 2205 (2017) allows driverless operation without a safety driver and stops cities from setting their own rules. SB 2807 (fully in effect May 28, 2026) requires authorization for *commercial* driverless fleets. **Personal-use vehicles are exempt.** | Medium-high (multiple secondary sources; check Tex. Transp. Code ch. 545 subch. J) |
+| Florida law | FS §316.85 allows a fully autonomous vehicle to operate with no human physically present. No state AV permit. | Medium-high |
+| Tesla HQ / build | Tesla HQ moved to Austin in 2021. The Cybercab is built at Giga Texas in Austin. | High |
+| Federal self-certification | Carmakers self-certify against federal safety standards (FMVSS), with no pre-approval. NHTSA Audit Query AQ26002 opened early Sept 2026, when public rides began. FMVSS 135: brakes "activated by means of a foot control". No finding against Tesla, and service hasn't been halted. | High |
+| Plug-in solar | About 10 states have enacted plug-in balcony solar laws: Utah, Maine, Virginia, Colorado, Maryland, Connecticut, Vermont, New Hampshire, New Jersey, California (effective Jan 2027). **Texas and Florida aren't on the list.** Elsewhere you generally need utility approval, so it isn't strictly "banned". | Medium. On air, "you can't plug a solar panel into your balcony" is the co-host's opinion, and Dave keeps his line factual. |
+| ~40,000 road deaths | US road deaths have run around 40,000 a year recently | High |
+| Kids | Tesla FAQ: under-13s not permitted. 13–17s must have an adult. Two riders maximum. | High |
+| Zones | Texas: Austin, Dallas, Houston, Fort Worth, San Antonio. Florida: Miami, Orlando, Tampa. Tesla can redraw zones and hold the car for weather. | Medium-high |
+| California | Bay Area service still runs with a safety driver. No driverless permit found. | Medium-high |
+| Earning on Robotaxi network | Prohibited for personal Cybercabs, reportedly until at least Q2 2027 | Medium |
+| Federal rule by 2028 (board) | **Our own prediction.** Nothing in the reporting says a federal rule is coming. | n/a |
+
+---
 
 ## Chapters (for YouTube / show notes)
 
-- 0:00 A $30,000 car that's a couch if you stop paying
-- 1:00 What you're actually buying
-- 2:30 The $299 subscription
-- 4:30 You can't take over
-- 6:00 How much of the city actually works (the Carrie Bradshaw car)
-- 7:30 The family test: can your 13-year-old ride alone?
-- 9:00 Who it's actually for (hint: not SF tech bros)
-- 11:00 Is this how ownership works now?
-- 12:30 Probability Board
-- 14:30 Verdict and homework
+- 0:00 No wheel. No pedals. No say.
+- 0:30 You can't take over
+- 1:45 Who let this happen? (Texas, Florida, and the solar panel)
+- 3:45 The $299 kill switch
+- 4:45 The Carrie Bradshaw car
+- 5:30 The family test
+- 6:15 Who's it actually for?
+- 7:00 Probability Board
+- 8:30 Verdict
 
 ## Show notes / site excerpt
 
-> Tesla's Cybercab is on sale to the public: $29,990, two seats, no steering wheel, no pedals, and a $299-a-month subscription it won't move without. We break down the real five-year cost, where it can and can't drive, who it's actually for, and whether this is the future of driving or the future of renting what you own.
+> No steering wheel. No pedals. No way to take over. Tesla's Cybercab is on sale for $29,990, plus a $299 monthly subscription it won't move without. It's legal in just two states, and that's no coincidence. We ask who let this happen, why a robot car got the green light before balcony solar did, and who on earth it's actually for.
 
-**Tags:** FUTURE PROBABILITY 03, Tesla, Cybercab, Autonomous Vehicles, Robotaxi, Subscriptions
+**Tags:** FUTURE PROBABILITY 03, Tesla, Cybercab, Autonomous Vehicles, Robotaxi, Regulation, Subscriptions
 
 ## Thumbnail idea
 
-The Cybercab parked with a padlock or "$299/mo" tag where the steering wheel should be. For the site's featured image, follow the house rule: use a text-free brand graphic, not the YouTube thumbnail.
+An empty driver's side with a big gap where the wheel should be, and three words: **NO WHEEL. NO PEDALS. NO SAY.** For the site's featured image, follow the house rule: use a text-free brand graphic, not the YouTube thumbnail.
 
 ## Sources (as of late Nov 2026)
 
@@ -458,5 +394,12 @@ The Cybercab parked with a padlock or "$299/mo" tag where the steering wheel sho
 - Basenor: [Robotaxi coverage, city by city](https://www.basenor.com/blogs/news/tesla-robotaxi-coverage-city-by-city-8-numbers-that-matter)
 - Wikipedia: [Tesla Robotaxi](https://en.wikipedia.org/wiki/Tesla_Robotaxi)
 - Wikipedia: [Tesla Cybercab](https://en.wikipedia.org/wiki/Tesla_Cybercab)
+- Drive Tesla Canada: [Cybercab begins interstate rides in Austin](https://driveteslacanada.ca/?p=126876)
+- Electrek: [Cybercab crashes and the speed problem](https://electrek.co/2026/11/16/tesla-cybercab-crashes-speed-problem/)
+- Spectrum News: [New Texas AV law takes effect end of May](https://spectrumlocalnews.com/tx/austin/news/2026/05/12/changes-coming-to-avs)
+- Dockduty: [Texas robotaxi law: SB 2205 and SB 2807](https://dockduty.com/blog/texas-robotaxi-law.html)
+- Dockduty: [Robotaxi laws by state](https://dockduty.com/robotaxi-laws-by-state.html)
+- Solcountry: [Balcony solar laws by state](https://solcountry.com/tracker)
+- IEEE Spectrum: [Plug-in balcony solar moves from hack to household](https://spectrum.ieee.org/plug-in-solar-power)
 
 *Probability estimates are our own aggregate judgement, not a published forecast.*
