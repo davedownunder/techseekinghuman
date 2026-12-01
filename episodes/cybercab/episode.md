@@ -161,6 +161,24 @@
 
 **DAVE:** Not a coincidence.
 
+**CO-HOST:** So how many states allow a car with *nobody* in the driver's seat?
+
+**DAVE:** Around twenty have laws that say yes. Arizona, California, Georgia, Nevada, Tennessee, plus Texas and Florida.
+
+**CO-HOST:** Twenty?!
+
+**DAVE:** About twenty. But they're not all equal. California makes you get permits first. That's why Tesla's still got a safety driver there.
+
+**CO-HOST:** And the ones that say no?
+
+**DAVE:** Massachusetts and New York both want a human in the car. Most of the rest haven't passed anything at all.
+
+**CO-HOST:** So it's a grey area in half the country.
+
+**DAVE:** And Tesla picked the two states with the fewest hoops for a car you *own*.
+
+**[ON SCREEN: US map in four colours. Green: says yes. Amber: yes, with permits. Red: requires a human. Grey: no law yet.]**
+
 **CO-HOST:** What about the federal government? Someone signed off on a car with no brake pedal.
 
 **DAVE:** That's the thing. Nobody signs off in advance. In the US, carmakers *self-certify*. Tesla says it meets the safety standards, and the regulator checks afterwards.
@@ -440,6 +458,7 @@ City and metro areas are approximate Census total-area figures **from memory, no
 | Can't take over | No owner remote driving found. Help comes only from Tesla's remote assistance. | Medium |
 | 55 mph on interstate | Cybercab has started interstate rides in Austin. **One rider's video** showed 55 mph in the rain (Drive Tesla Canada). Electrek reports the Robotaxi service has largely avoided highways like MoPac and US-183. No official top speed found. | Medium-low. Say "one rider filmed it", as the script does. |
 | Texas law | SB 2205 (2017) allows driverless operation without a safety driver and stops cities from setting their own rules. SB 2807 (fully in effect May 28, 2026) requires authorization for *commercial* driverless fleets. **Personal-use vehicles are exempt.** | Medium-high (multiple secondary sources; check Tex. Transp. Code ch. 545 subch. J) |
+| State-by-state | **There's no official count.** One guide says about **21 states** allow driverless operation without a safety driver, but secondary sources conflict, and none of this came from NCSL or IIHS. Statutes reported as allowing no-human operation: Arizona, California (with DMV and CPUC permits), Florida, Georgia, Nevada, Pennsylvania, Tennessee, Texas, plus Alabama, Iowa, Michigan, Mississippi, Nebraska, New Hampshire, North Carolina, Oklahoma, South Dakota, Utah, West Virginia. **Require a human / no framework:** Massachusetts (no AV law, and testing needs a person in the car) and New York (requires a licensed driver, and the governor's robotaxi proposal was withdrawn Feb 2026). Pending: Ohio and Missouri bills. Most other states are silent, which is a grey area. **Verify against the NCSL AV legislation database before you build the map graphic.** | Medium-low on the exact list. Medium-high on MA, NY, CA, TX and FL. |
 | Florida law | FS §316.85 allows a fully autonomous vehicle to operate with no human physically present. No state AV permit. | Medium-high |
 | Tesla HQ / build | Tesla HQ moved to Austin in 2021. The Cybercab is built at Giga Texas in Austin. | High |
 | Federal self-certification | Carmakers self-certify against federal safety standards (FMVSS), with no pre-approval. NHTSA Audit Query AQ26002 opened early Sept 2026, when public rides began. FMVSS 135: brakes "activated by means of a foot control". No finding against Tesla, and service hasn't been halted. | High |
@@ -521,6 +540,9 @@ An empty driver's side with a big gap where the wheel should be, and three words
 - Spectrum News: [New Texas AV law takes effect end of May](https://spectrumlocalnews.com/tx/austin/news/2026/05/12/changes-coming-to-avs)
 - Dockduty: [Texas robotaxi law: SB 2205 and SB 2807](https://dockduty.com/blog/texas-robotaxi-law.html)
 - Dockduty: [Robotaxi laws by state](https://dockduty.com/robotaxi-laws-by-state.html)
+- Dockduty: [Robotaxi laws by state 2026](https://dockduty.com/robotaxi-laws-by-state.html)
+- Safe Self Drive: [Self-driving car laws, all 50 states](https://safeselfdrive.org/self-driving-car-laws-by-state/)
+- LawSignals: [Autonomous vehicle laws by state](https://lawsignals.com/ai-legislation/autonomous-vehicle-laws)
 - Solcountry: [Balcony solar laws by state](https://solcountry.com/tracker)
 - IEEE Spectrum: [Plug-in balcony solar moves from hack to household](https://spectrum.ieee.org/plug-in-solar-power)
 
