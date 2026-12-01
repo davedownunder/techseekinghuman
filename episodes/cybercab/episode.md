@@ -1,7 +1,7 @@
 # No Wheel. No Pedals. No Say. The $30,000 Cybercab.
 
 **Tech Seeking Human: Future Probability 03 (two-host episode, punchy cut)**
-**Runtime target:** about 10 minutes, roughly 1,450 spoken words. Timestamps are estimates, so re-time after the edit.
+**Runtime target:** about 11 minutes, roughly 1,650 spoken words. Timestamps are estimates, so re-time after the edit.
 **Status:** ready to record. Check the fact sheet on the day you record, because Tesla can change these terms with a month's notice.
 
 **Style note:** short lines and no speeches. If a line runs past two sentences, cut it. Leave the jokes room to breathe and nothing else.
@@ -191,15 +191,53 @@
 
 **CO-HOST:** It's the Wild West.
 
-**DAVE:** I'll give Tesla's side one line, to be fair. Humans kill about 40,000 people a year on American roads. The bet is that software ends up safer than us.
+### Robots plus humans: why the mix doesn't work (4:45)
 
-**CO-HOST:** Maybe. But "ends up" is doing a lot of work. And right now they're testing that bet on public streets.
+**DAVE:** I'll give their side, to be fair. Humans kill about 40,000 people a year on American roads. The bet is that software ends up safer than us.
+
+**CO-HOST:** And if *every* car was a robot, I'd probably buy that.
+
+**DAVE:** But?
+
+**CO-HOST:** But it's not every car. It's robots *mixed in* with humans. Massholes, teenagers, someone eating a burrito on I-95.
+
+**DAVE:** It's like someone else taking over my Claude halfway through a job. They don't know how I use it, and it all goes sideways.
+
+**CO-HOST:** Two completely different ways of driving, sharing one road.
+
+**DAVE:** And the data actually backs you up. Look at Waymo's most serious crashes. Of the worst 23, 16 were a *human* rear-ending the Waymo.
+
+**CO-HOST:** So the robot's not the bad driver.
+
+**DAVE:** An independent insurance-industry study this year found Waymo crashes about two-thirds less than human drivers. The robot's fine. It's the *mix* that's the problem.
+
+**CO-HOST:** So where does this end up?
+
+**DAVE:** My bet? Separate roads. Lanes for the robots, lanes for the humans.
+
+**CO-HOST:** Is anyone actually doing that?
+
+**DAVE:** Michigan. There's a test lane on I-94 near Detroit, set up for automated vehicles, and a plan to stretch it 40 miles to Ann Arbor.
+
+**CO-HOST:** How's that going?
+
+**DAVE:** The county it runs through voted against it.
+
+**CO-HOST:** Of course they did. Hang on. A dedicated lane, for driverless vehicles only, fenced off from people...
+
+**DAVE:** Yeah.
+
+**CO-HOST:** That's a *train*.
+
+**DAVE:** *(laughs)* We've reinvented the train.
+
+**CO-HOST:** And until then, they're testing on public streets.
 
 **DAVE:** With pedestrians who never signed anything.
 
 ---
 
-## 4. The $299 kill switch (5:00)
+## 4. The $299 kill switch (6:00)
 
 **CO-HOST:** Okay. Thirty grand. Then what?
 
@@ -227,7 +265,7 @@
 
 ---
 
-## 5. The Carrie Bradshaw car (6:00)
+## 5. The Carrie Bradshaw car (7:00)
 
 **CO-HOST:** Where does it actually work?
 
@@ -257,7 +295,7 @@
 
 ---
 
-## 6. The family test (6:45)
+## 6. The family test (7:45)
 
 **CO-HOST:** I've got a 13-year-old. Can I send her to soccer in it?
 
@@ -281,7 +319,7 @@
 
 ---
 
-## 7. Who's it for? (7:30)
+## 7. Who's it for? (8:30)
 
 **CO-HOST:** And young people? They can barely afford groceries.
 
@@ -303,7 +341,7 @@
 
 ---
 
-## 8. Probability Board (8:15)
+## 8. Probability Board (9:15)
 
 **DAVE:** Quick-fire. These are our own calls, not a published forecast.
 
@@ -337,13 +375,17 @@
 
 **CO-HOST:** Ten. And that's being generous to I-95.
 
+**DAVE:** A US city with a robots-only lane on a major road by 2030?
+
+**CO-HOST:** Twenty-five. Michigan's trying, and the locals already said no.
+
 **DAVE:** Car-as-a-subscription normal by 2030?
 
 **CO-HOST:** Sixty-five. That's coming either way.
 
 ---
 
-## Verdict and homework (9:45)
+## Verdict and homework (10:45)
 
 **DAVE:** So, is this the future of driving?
 
@@ -403,6 +445,10 @@ City and metro areas are approximate Census total-area figures **from memory, no
 | Federal self-certification | Carmakers self-certify against federal safety standards (FMVSS), with no pre-approval. NHTSA Audit Query AQ26002 opened early Sept 2026, when public rides began. FMVSS 135: brakes "activated by means of a foot control". No finding against Tesla, and service hasn't been halted. | High |
 | Plug-in solar | About 10 states have enacted plug-in balcony solar laws: Utah, Maine, Virginia, Colorado, Maryland, Connecticut, Vermont, New Hampshire, New Jersey, California (effective Jan 2027). **Texas and Florida aren't on the list.** Elsewhere you generally need utility approval, so it isn't strictly "banned". | Medium. On air, "you can't plug a solar panel into your balcony" is the co-host's opinion, and Dave keeps his line factual. |
 | ~40,000 road deaths | US road deaths have run around 40,000 a year recently | High |
+| Mixed-traffic crashes | Ars Technica's analysis of Waymo data: of the 23 most serious Waymo crashes, 16 involved a human rear-ending the Waymo, and 3 more were a human running a red light. **This is Waymo data, not Tesla.** | Medium-high |
+| "Two-thirds less" | IIHS study (July 2026): Waymo driverless vehicles had police-reported crash involvement rates 68% lower than human drivers in the same areas. It applies only to the vehicles studied. Waymo's own figures are higher (82% fewer injury crashes), but they're self-reported. | High |
+| Michigan AV lane | Cavnue/MDOT pilot: a 3-mile left lane on westbound I-94 in Wayne County with connected and automated vehicle infrastructure, running since 2024 (planned end Dec 2025, current status unconfirmed). The proposed corridor is about 39 miles, Detroit to Ann Arbor, repurposing existing lanes. Wayne County's board voted unanimously to oppose it. It's a *connected and automated vehicle* lane, not strictly "robots only", so on air "set up for automated vehicles" is accurate. | Medium |
+| "My Claude" line | Your line. The analogy is yours, not a quote. | n/a |
 | Kids | Tesla FAQ: under-13s not permitted. 13–17s must have an adult. Two riders maximum. | High |
 | Zones | Texas: Austin, Dallas, Houston, Fort Worth, San Antonio. Florida: Miami, Orlando, Tampa. Tesla can redraw zones and hold the car for weather. | Medium-high |
 | California | Bay Area service still runs with a safety driver. No driverless permit found. | Medium-high |
@@ -420,12 +466,13 @@ City and metro areas are approximate Census total-area figures **from memory, no
 - 0:30 You can't take over
 - 1:30 It only knows what it's seen (trains, kangaroos and Massholes)
 - 3:00 Who let this happen? (Texas, Florida, and the solar panel)
-- 5:00 The $299 kill switch
-- 6:00 The Carrie Bradshaw car
-- 6:45 The family test
-- 7:30 Who's it actually for?
-- 8:15 Probability Board
-- 9:45 Verdict
+- 4:45 Robots plus humans: why the mix doesn't work
+- 6:00 The $299 kill switch
+- 7:00 The Carrie Bradshaw car
+- 7:45 The family test
+- 8:30 Who's it actually for?
+- 9:15 Probability Board
+- 10:45 Verdict
 
 ## Show notes / site excerpt
 
@@ -464,6 +511,11 @@ An empty driver's side with a big gap where the wheel should be, and three words
 - Boston.com: [Waymo wants to expand into Boston. Massachusetts law isn't ready](https://www.boston.com/news/business/2026/02/06/waymo-wants-to-expand-into-boston-massachusetts-law-isnt-ready/)
 - Autonomous Boston: [Why Massachusetts has no AV law](https://autonomousboston.com/massachusetts/why-no-av-law)
 - Daily Hampshire Gazette: [Getting ahead of the driverless era in Massachusetts](https://gazettenet.com/2026/11/27/getting-ahead-of-the-driverless-era-in-massachusetts/)
+- Slashdot / Ars Technica: [Human drivers keep rear-ending Waymos](https://tech.slashdot.org/story/24/09/11/2045254/human-drivers-keep-rear-ending-waymos)
+- IIHS: [Crash experiences of highly automated vehicles and human drivers](https://www.iihs.org/research-areas/bibliography/ref/2374)
+- Understanding AI: [Human drivers keep crashing into Waymos](https://www.understandingai.org/p/human-drivers-keep-crashing-into-454)
+- MDOT: [I-94 CAV corridor project](https://www.michigan.gov/mdot/projects-studies/i-94-cav-corridor-project)
+- Transport Topics: [Michigan county board opposes I-94 self-driving corridor](https://www.ttnews.com/articles/board-opposes-smart-road-mich)
 - Drive Tesla Canada: [Cybercab begins interstate rides in Austin](https://driveteslacanada.ca/?p=126876)
 - Electrek: [Cybercab crashes and the speed problem](https://electrek.co/2026/11/16/tesla-cybercab-crashes-speed-problem/)
 - Spectrum News: [New Texas AV law takes effect end of May](https://spectrumlocalnews.com/tx/austin/news/2026/05/12/changes-coming-to-avs)
