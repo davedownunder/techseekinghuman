@@ -1,7 +1,7 @@
 # You Can Buy a Cybercab Now. But Do You Own It?
 
 **Tech Seeking Human: Future Probability 03 (solo episode)**
-**Runtime target:** about 14 minutes, roughly 2,100 spoken words
+**Runtime target:** about 16 minutes, roughly 2,600 spoken words
 **Status:** draft script, ready to record. Check the facts below again on the day you record, because Tesla can change these terms with a month's notice.
 
 ---
@@ -23,6 +23,12 @@
 | Earning money | Owners can't put it on the Robotaxi network or rent it out. Reports say that restriction holds until at least Q2 2027. | Medium |
 | Musk's response | Told MKBHD the fee is too high and "should match the cost of" FSD plus connectivity on other Teslas, which works out to roughly $115 a month. **Nothing has been changed yet.** | Medium (I've only seen this secondhand) |
 | Regulators | NHTSA Audit Query AQ26002, opened in early September 2026 when public rides began in Austin. It asks how a car with no wheel or pedals self-certified against federal safety standards. FMVSS 135 says service brakes are "activated by means of a foot control". No finding against the car so far, and service hasn't been halted. | High |
+| Kids | Tesla's Cybercab FAQ says **under-13s are not permitted** to ride. **13–17s must be accompanied by an adult.** The subscription agreement's wording on under-13s is softer ("advises against", adult must be present), but neither allows a child to ride alone. The terms also cap it at **two riders**. | High |
+| Riding alone at 18+ | Only one secondary report says this. Tesla's own pages don't state it. | Low |
+| Sending it empty | **Unconfirmed.** I found no source saying an owner can send it empty to pick someone up and bring it back. | Unknown |
+| Owner remote control | There's no evidence an owner can steer or drive it remotely. Help comes only from Tesla's remote assistance. | Medium |
+| Zone sizes | Austin ~443 sq mi (after a recent expansion from ~272). Dallas ~150 sq mi (some sources say 81). Miami ~59 sq mi. One analysis found Austin's *usable* area was about 41% smaller than advertised. These figures come mostly from community trackers, not Tesla. | Medium |
+| San Francisco / California | **Not included.** Tesla's Bay Area service still runs with a safety driver, and I found no driverless permit. The personal Cybercab is Texas and Florida only. | Medium-high |
 | Range / charging | **Sources conflict.** Range is roughly 280–290 miles. Charging is reported as either DC fast charging only or inductive only. Most sources agree there's no onboard AC charger, so you can't charge it at home. | **Low: don't state specs on air** |
 
 **5-year maths:** $29,990 + (59 × $299) = **$47,631** before tax, insurance, charging and registration. Over 60 months the subscription alone is $17,940, which is 60% of the sticker price again.
@@ -90,12 +96,16 @@
 
 ## 4. Where you can use it, and where you can't (6:00)
 
+> When we first talked about this, we assumed it'd launch in San Francisco for tech bros who want to answer emails on the commute. Wrong. California hasn't let Tesla go driverless. Its Bay Area service still has a safety driver. So it's not SF at all.
+>
 > Here's the map. The personal Cybercab works inside Tesla's Robotaxi zones only:
 >
 > - **Texas:** Austin, Dallas, Houston, Fort Worth, San Antonio
 > - **Florida:** Miami, Orlando, Tampa
 >
-> Outside the zone, it parks.
+> Eight cities, two states. And "city" is generous. It isn't the whole city, it's a geofence drawn inside it. Austin's zone is about 440 square miles, which is the biggest one. Miami's is about 60. One analysis found the area Tesla can actually serve in Austin was about 40% smaller than the map Tesla advertised.
+>
+> So when people ask "how many roads are mapped?", the honest answer is: only the ones inside Tesla's lines. Outside the zone, it parks.
 >
 > So no road trip to the coast, no visiting family two states away, no "let's just drive and see where we end up." Tesla can redraw those zones, and it can hold the car for weather, road conditions or safety.
 >
@@ -107,23 +117,51 @@
 
 ---
 
-## 5. Who is this actually for? (7:30)
+## 5. The family test (7:30)
+
+> Here's the first question we kept coming back to: who wants a car that only fits two people?
+>
+> If you're a family of three, you can't all go out to dinner in it. Full stop.
+>
+> But the dream pitch for parents is this. Your 13-year-old has soccer training. You put her in the Cybercab, it drops her at the field, parks on the edge, and brings her home. You never leave your desk.
+>
+> Here's what Tesla's own rules say:
+>
+> - **Under 13?** Not allowed in a Cybercab at all, according to Tesla's FAQ. Even with a parent.
+> - **13 to 17?** Allowed, but only **with an adult** in the car.
+> - **Two seats.** So it's one parent and one kid. Got a second kid who also plays soccer? One of you is walking.
+>
+> So no, you can't put your 13-year-old in it alone. Or your 16-year-old. A parent still has to ride along, which means a parent still loses the hour. The car is doing the driving, but you're still doing the *chaperoning*.
+>
+> And can you take control from your phone, like a remote-control car, so you've got full control while she's in it? No. There's no evidence owners can steer it remotely at all. If something goes wrong, the help comes from Tesla's remote assistance team, not from you.
+>
+> Can you at least send it home empty and call it back at the end of training? I couldn't confirm that's allowed for a personal Cybercab. And even if it is, she can't ride back in it alone anyway.
+>
+> So the soccer-run fantasy, which is the one feature that would make this a *family* car, is exactly the one it can't do.
+
+---
+
+## 6. Who is this actually for? (9:00)
 
 > I don't want to just dunk on it. There are real use cases.
 >
 > **1. The solo commuter in a covered city.** If you live and work inside Austin and drive the same 20 minutes twice a day, this is effectively a private chauffeur for about $10 a day plus the car. That's a real product.
 >
-> **2. People who can't, or shouldn't, drive.** Older parents who've had to hand in the keys. People with disabilities. For them, a car that drives itself could be life changing. *(Check before recording: I haven't confirmed whether Tesla requires a licence holder on board, or whether a minor can ride alone.)*
+> **2. People who can't, or shouldn't, drive.** Older parents who've had to hand in the keys. People with disabilities. For them, a car that drives itself could be life changing. *(Check before recording: I haven't confirmed whether an adult with no licence can own and ride in one.)*
 >
-> **3. The second car for a household.** It does the school run, the shopping and the airport drop-off, while the "real" car does the weekends away.
+> **3. The second car for a couple with no kids at home.** It does the commute, the shopping and the airport drop-off, while the "real" car does the weekends away and anything with more than two people. It *can't* do the school run, for the reasons we just covered.
 >
 > **4. The side hustle, which isn't allowed yet.** Lots of people assume you'll send it out as a robotaxi while you sleep and it'll pay for itself. Right now the terms say no. Personal Cybercabs can't go on the Robotaxi network or be rented out, reportedly until at least Q2 2027. If that changes, the whole maths changes. Today, it's a cost, not an income.
 >
-> And who it's *not* for: families of three or more, anyone who leaves the metro area, and anyone who hates the idea of a company holding their keys.
+> And who it's *not* for: families, anyone who leaves the metro area, and anyone who hates the idea of a company holding their keys.
+>
+> And the younger generation? This is where I think the launch falls over. Young people are the ones most comfortable with an app instead of a licence. They're also the ones being squeezed hardest on rent and groceries. Thirty grand up front *plus* $299 a month, forever, with a price Tesla can raise at a month's notice? Most twenty-somethings I know would rather pay per ride, or not at all. Subscription fatigue is real, and this asks for the biggest subscription they'd have after rent.
+>
+> So realistically, who does it leave? A well-paid single person or couple who lives *and* works inside one of eight geofences in Texas or Florida. That's not a mass-market car. That's a pilot programme with a price tag.
 
 ---
 
-## 6. The bigger question: is this how ownership works now? (9:30)
+## 7. The bigger question: is this how ownership works now? (11:00)
 
 > Zoom out, because this isn't really about one car.
 >
@@ -139,7 +177,7 @@
 
 ---
 
-## 7. Probability Board: is this the future of driving? (11:00)
+## 8. Probability Board: is this the future of driving? (12:30)
 
 > Time for the board. These are my own judgements, not a forecast anyone published.
 
@@ -148,6 +186,8 @@
 - **Personal Cybercabs available outside Texas and Florida by end of 2027:** *35%.* Expansion depends on Robotaxi zones, and those have moved slower than promised.
 - **Tesla cuts the subscription meaningfully below $299 by end of 2027:** *55%.* The CEO has publicly called it too high. That's a strong signal, but it isn't a commitment.
 - **Owners allowed to earn on the Robotaxi network by end of 2027:** *40%.* It's the whole original pitch, but there's regulatory and insurance friction.
+- **Tesla allows unaccompanied teens (13–17) in personal Cybercabs by end of 2027:** *15%.* That's the feature parents actually want, and it's the hardest one to clear with lawyers and regulators.
+- **Personal Cybercab available in California by end of 2027:** *20%.* Tesla doesn't have a driverless permit there yet.
 - **Steering-wheel-free cars are a majority of new US sales by 2035:** *under 10%.* Robotaxi fleets, yes. Private driveways, not that fast.
 - **"Car as a subscription" becomes normal for new cars by 2030:** *65%.* That one's coming whether the Cybercab wins or not.
 
@@ -155,7 +195,7 @@
 
 ---
 
-## Close and homework (13:00)
+## Close and homework (14:30)
 
 > Your homework: pull up your last three months of car spending, so fuel, parking, rego, insurance and rideshare. Then ask whether you'd pay $299 a month for the right to *never drive again*, inside one city, with no way to take the wheel.
 >
@@ -172,10 +212,11 @@
 - 2:30 The $299 subscription
 - 4:30 You can't take over
 - 6:00 Where it works, and where it doesn't
-- 7:30 Who it's actually for
-- 9:30 Is this how ownership works now?
-- 11:00 Probability Board
-- 13:00 Verdict and homework
+- 7:30 The family test: can your 13-year-old ride alone?
+- 9:00 Who it's actually for (hint: not SF tech bros)
+- 11:00 Is this how ownership works now?
+- 12:30 Probability Board
+- 14:30 Verdict and homework
 
 ## Show notes / site excerpt
 
@@ -200,6 +241,10 @@ The Cybercab parked with a padlock or "$299/mo" tag where the steering wheel sho
 - Shattered: [Private purchase: three limits](https://shattered.io/tesla-cybercab-private-purchase-terms-three-limits-29990-299-month/)
 - NHTSA: [Investigation into Cybercab self-certification](https://www.nhtsa.gov/press-releases/investigation-tesla-cybercab-self-certification)
 - The Register: [Watchdog probes Cybercab self-certification](https://www.theregister.com/offbeat/2026/09/07/us-watchdog-opens-probe-into-teslas-cybercab-self-certification/5294833)
+- Tesla: [Cybercab FAQ](https://www.tesla.com/support/robotaxi/cybercab) and [Autonomy Subscription Agreement](https://www.tesla.com/configurator/api/v4/terms?locale=en_US&model=cc&saleType=Sale&category=autonomy_subs)
+- TechCrunch: [No little kids allowed](https://techcrunch.com/2026/09/04/no-little-kids-allowed-and-other-new-info-about-teslas-cybercab/)
+- Not a Tesla App: [Robotaxi markets and their actual sizes](https://www.notateslaapp.com/news/4748/teslas-active-robotaxi-markets-and-their-sizes)
+- Wikipedia: [Tesla Robotaxi](https://en.wikipedia.org/wiki/Tesla_Robotaxi)
 - Wikipedia: [Tesla Cybercab](https://en.wikipedia.org/wiki/Tesla_Cybercab)
 
 *Probability estimates are our own aggregate judgement, not a published forecast.*
