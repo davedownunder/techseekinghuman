@@ -1,7 +1,7 @@
 # You Can Buy a Cybercab Now. But Do You Own It?
 
 **Tech Seeking Human: Future Probability 03 (two-host episode)**
-**Runtime target:** about 16 minutes, roughly 2,800 spoken words
+**Runtime target:** about 14–16 minutes, roughly 2,000 spoken words (timestamps are estimates; re-time after the edit)
 **Status:** draft script, ready to record. Check the facts below again on the day you record, because Tesla can change these terms with a month's notice.
 
 ---
