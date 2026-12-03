@@ -22,8 +22,7 @@ I've worked in software for over two decades, and this looks a lot like shipping
 0:44 Driverless trains are fenced in. This isn't.
 1:00 Kangaroos, moose and Massholes
 1:46 Why only Texas and Florida? (And who approved it?)
-2:10 Robot cars yes, balcony solar no
-2:18 Shipping before it's ready
+2:10 Robot cars yes, balcony solar no. Shipping before it's ready
 2:45 40,000 deaths and the human–robot mix
 3:24 We've reinvented the train
 3:38 $299 a month or it's a couch. Who's it for?
