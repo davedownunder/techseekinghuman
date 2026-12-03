@@ -1,14 +1,16 @@
 # YouTube package: Cybercab
 
-## Title (pick one)
+## Title (final)
 
-1. **Tesla Will Sell You a $30,000 Car You Can't Drive** (recommended: plain, curious, pairs with the thumbnail)
-2. Tesla's $30K Cybercab: No Wheel, No Brakes, $299/Month or It Stops
-3. I'd Ride a Cybercab. I'd Never Buy One.
+**Tesla Will Sell You a $30,000 Car You Can't Drive**
 
-## Thumbnail
+Alternates, kept in case you want to A/B test with YouTube's "Test & compare":
+- Would You Buy a Cybercab? No Wheel. No Brakes. No Way… Or?
+- I'd Ride a Cybercab. I'd Never Buy One.
 
-`thumbnail.jpg` (1280×720). Text: **NO WHEEL. / NO SAY.** with a red "$299/mo or it stops" chip, the gold Cybercab at night, and Dave mid-"seriously?" reaction.
+## Thumbnail (final)
+
+`cybercab-thumbnail.jpg` (1280×720). Text: **NO WHEEL. / NO SAY.** with a red "$299/mo or it stops" chip, the gold Cybercab at night, and Dave mid-"seriously?" reaction. The title carries "$30,000" and "can't drive", so the thumbnail adds new information (no wheel, the subscription) instead of repeating the title.
 
 ## Description
 
