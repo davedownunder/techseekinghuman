@@ -236,9 +236,7 @@ An empty driver's side with a big gap where the wheel should be, and three words
 
 ## B-roll credits (Pexels, free to use)
 
-- mygiguser — https://www.pexels.com/video/self-driving-electric-car-in-action-32024440/
 - Ahmad Assaf — https://www.pexels.com/video/pedestrians-crossing-the-street-in-the-city-of-antwerp-belgium-14413746/
-- Özge  Kurban — https://www.pexels.com/video/driving-on-road-in-rain-at-night-11785816/
 - Dimas Prasetya — https://www.pexels.com/video/traffic-on-street-in-rush-hour-14552312/
 - Sammy Marrco — https://www.pexels.com/video/busy-boston-street-with-bus-and-traffic-38716471/
 - James Hamar — https://www.pexels.com/video/drone-shot-of-a-city-boston-massachusetts-usa-12595928/
@@ -246,4 +244,7 @@ An empty driver's side with a big gap where the wheel should be, and three words
 - CAPTKHO kho — https://www.pexels.com/video/busy-manhattan-street-with-yellow-cabs-and-skyscrapers-29457262/
 - Igor Visuals — https://www.pexels.com/video/person-booking-uber-ride-3657393/
 - Caleb Oquendo — https://www.pexels.com/video/a-busy-street-7721220/
-- mygiguser — https://www.pexels.com/video/tesla-self-driving-car-interior-view-32024439/
+- Drone Task Force — https://www.pexels.com/video/aerial-view-of-austin-skyline-and-waterfront-34814962/
+
+**Cybercab photos:** supplied by the host and cleared for use.
+**Music:** original bed composed for this episode (no third-party licence).
