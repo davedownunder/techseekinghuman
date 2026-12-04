@@ -60,3 +60,24 @@ Music: "Ceiling", made with Suno
 ## Tags
 
 tesla cybercab, cybercab price, cybercab subscription, tesla robotaxi, self driving car, driverless car, autonomous vehicles, waymo, tesla fsd, no steering wheel, robotaxi texas, tech seeking human
+
+---
+
+# Instagram Reel
+
+**File:** `cybercab-reel.mp4` (1080×1920, 0:42, captions burned in, -14 LUFS)
+**Cover:** pick the opening gold-Cybercab frame with "$30K Tesla. You can't drive it." showing.
+
+**Post caption:**
+
+Tesla will sell you a $30,000 car you're not allowed to drive. 🚗
+
+No steering wheel. No pedals. No way to take over. And if you stop paying $299 a month, it's a very expensive couch. 🛋️
+
+I'd ride one. I just wouldn't buy one.
+
+Would you get in? 👇
+
+Full episode on YouTube: Tech Seeking Human (link in bio)
+
+#Tesla #Cybercab #Robotaxi #SelfDrivingCars #AutonomousVehicles #FutureOfTransport #TechNews #EV
