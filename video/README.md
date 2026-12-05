@@ -37,12 +37,19 @@ Kept separate from the Next.js site: this folder has its own `package.json`.
    npm run studio
    npx remotion render src/index.ts HomeAssistantShort out/short-raw.mp4 --crf=18
    ```
-6. **Audio finish.** Even out the levels between your voice and the watch speaker, and normalise loudness for YouTube:
+6. **Audio finish.** First lift Claude's lines, using the volume filter that `build_edl.py` writes from the speaker ranges. Then even out the levels and normalise loudness for YouTube:
    ```sh
    ffmpeg -i out/short-raw.mp4 -c:v copy \
-     -af "highpass=f=80,dynaudnorm=f=200:g=11:m=12:p=0.9,loudnorm=I=-14:TP=-1.5:LRA=11" \
+     -af "highpass=f=80,$(cat src/data.claude-boost.txt),dynaudnorm=f=200:g=11:m=10:p=0.9,loudnorm=I=-14:TP=-1.5:LRA=11" \
      -c:a aac -b:a 192k out/short.mp4
    ```
+
+Shaky handheld sections can be stabilised with vid.stab into a separate clip. Map it in the cut list's `sources` with its start `offset`, and point segments at it with `"src"`:
+```sh
+ffmpeg -ss 124 -to 163 -i public/ha_1080.mp4 -vf vidstabdetect=shakiness=8:accuracy=15:result=gym.trf -f null -
+ffmpeg -ss 124 -to 163 -i public/ha_1080.mp4 -vf "vidstabtransform=input=gym.trf:smoothing=20:zoom=10,unsharp=5:5:0.6" \
+  -c:v libx264 -crf 18 -g 30 -c:a aac public/ha_gym_stab.mp4
+```
 
 Fonts are Inter Display and DejaVu Sans Mono, both loaded from the system. Brand colours are in `src/brand.ts`.
 

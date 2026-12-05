@@ -9,7 +9,7 @@ export const Short: React.FC = () => (
     {data.segments.map((seg, i) => (
       <Sequence key={i} from={seg.from} durationInFrames={seg.len}>
         <OffthreadVideo
-          src={staticFile(data.src)}
+          src={staticFile(seg.src)}
           trimBefore={seg.trimBefore}
           trimAfter={seg.trimBefore + seg.len}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}

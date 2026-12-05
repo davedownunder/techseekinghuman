@@ -24,7 +24,7 @@ export const HookTitle: React.FC = () => {
         }}
       >
         <div style={{ fontFamily: brand.mono, fontSize: 28, letterSpacing: 8, color: brand.dim, marginBottom: 14 }}>
-          VOICE · ON APPLE WATCH
+          APPLE WATCH · HOME ASSISTANT
         </div>
         <div style={{ fontFamily: brand.headline, fontWeight: 800, fontSize: 66, lineHeight: 1.02, color: brand.text }}>
           <span style={{ color: brand.bracket }}>&lt; </span>
